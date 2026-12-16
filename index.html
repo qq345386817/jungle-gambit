@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jungle Gambit — Adorable 3D Animal Chess for Apple Platforms</title>
+  <meta name="description" content="Classic 9×7 Dou Shou Qi reimagined as a tactile 3D miniature board game for iPhone, iPad, Mac, Apple TV, and Apple Vision Pro. Free, offline-ready, with cross-platform LAN multiplayer." />
+  <meta property="og:title" content="Jungle Gambit — 3D Animal Chess for Apple Platforms" />
+  <meta property="og:description" content="Adorable 3D miniature Dou Shou Qi with skeletal walking, footprints, 44.1 kHz voices, and cross-platform LAN multiplayer. 100% free, zero ads." />
+  <meta property="og:image" content="assets/images/og-cover.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon-light.png" />
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+
+  <!-- Morphing Floating Pill Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img
+          class="brand-icon"
+          src="assets/images/icon-light.png"
+          data-light-src="assets/images/icon-light.png"
+          data-dark-src="assets/images/icon-dark.png"
+          alt="Jungle Gambit Icon"
+          width="32"
+          height="32"
+        />
+        <span>Jungle Gambit</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#platforms" data-i18n="nav.platforms">Platforms</a>
+        <a href="#animals" data-i18n="nav.animals">Animals</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="control-pill" title="Language">
+          <span aria-hidden="true">🌐</span>
+          <select id="lang-select" class="lang-select" aria-label="Language"></select>
+        </label>
+
+        <button type="button" id="theme-toggle-btn" class="control-pill" title="Theme: System / Light / Dark">
+          <span id="theme-toggle-icon" aria-hidden="true">◑</span>
+        </button>
+
+        <a class="btn-nav-cta" href="#download" data-i18n="nav.cta">Play Free</a>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#features" data-i18n="nav.features">Features</a>
+    <a href="#platforms" data-i18n="nav.platforms">Platforms</a>
+    <a href="#animals" data-i18n="nav.animals">Animals</a>
+    <a href="help.html" data-i18n="nav.help">Help</a>
+    <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">Native on iPhone, iPad, Mac, Apple TV &amp; Vision Pro</span>
+            </div>
+
+            <h1>
+              <span data-i18n="hero.h1.pre">Animal chess, made</span>
+              <span class="accent-wave">
+                <span data-i18n="hero.h1.accent">delightfully</span>
+                <svg viewBox="0 0 220 14" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M3 10.5C42 2.5 92 13 136 6.2C168 1.5 194 9.5 217 5.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span data-i18n="hero.h1.post">alive.</span>
+            </h1>
+
+            <p class="hero-sub" data-i18n="hero.sub">
+              Drag adorable 3D figurines across a handcrafted walnut tabletop, leap rivers, leave tiny paw prints, and challenge friends over cross-platform LAN — 100% free with zero ads.
+            </p>
+
+            <div class="hero-ctas" id="download">
+              <a class="btn-primary" href="help.html#lan">
+                <span aria-hidden="true"></span>
+                <span data-i18n="hero.cta.primary">Join TestFlight Beta</span>
+              </a>
+              <a class="btn-secondary" href="help.html" data-i18n="hero.cta.secondary">How to Play</a>
+            </div>
+
+            <div class="trust-strip">
+              <span class="trust-item">✦ <span data-i18n="hero.trust.free">100% Free Forever</span></span>
+              <span class="trust-item">🛡 <span data-i18n="hero.trust.privacy">Zero Tracking · Kids-Safe</span></span>
+              <span class="trust-item">◑ <span data-i18n="hero.trust.lang">8 Languages · Light &amp; Dark</span></span>
+            </div>
+
+            <div class="platform-pills">
+              <span class="platform-pill">📱 iOS 16+</span>
+              <span class="platform-pill">💻 macOS 14+</span>
+              <span class="platform-pill">📺 tvOS 16+</span>
+              <span class="platform-pill">🥽 visionOS 2+</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-device-mac">
+              <img
+                src="assets/images/mac-light.jpg"
+                data-light-src="assets/images/mac-light.jpg"
+                data-dark-src="assets/images/mac-dark.jpg"
+                alt="Jungle Gambit running natively on Mac"
+              />
+            </div>
+
+            <div class="hero-device-phone">
+              <img
+                src="assets/images/ios-light.jpg"
+                data-light-src="assets/images/ios-light.jpg"
+                data-dark-src="assets/images/ios-dark.jpg"
+                alt="Jungle Gambit running on iPhone"
+              />
+            </div>
+
+            <div class="hero-float-badge">
+              <span aria-hidden="true">📡</span>
+              <span data-i18n="hero.badge">LAN Cross-Play Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Strip (TextSniper-inspired scannable cadence) -->
+    <section class="section section-band">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <div class="section-eyebrow" data-i18n="steps.eyebrow">How it plays</div>
+          <h2 data-i18n="steps.title">Pick up in 10 seconds. Master for years.</h2>
+          <p data-i18n="steps.sub">Classic 9×7 Dou Shou Qi rules paired with tactile drag-to-move physics and animated 3D comedy battles.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num">01 · GESTURE</span>
+            <h3 data-i18n="steps.1.title">Drag or tap to move</h3>
+            <p data-i18n="steps.1.body">Touch any friendly animal and drag across tiles to preview a glowing 3D path — release to watch it walk and leave real paw prints.</p>
+            <div class="kbd-row">
+              <span class="kbd">Drag</span>
+              <span class="kbd">Pinch</span>
+              <span class="kbd">Orbit</span>
+            </div>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-num">02 · STRATEGY</span>
+            <h3 data-i18n="steps.2.title">Outsmart with special rules</h3>
+            <p data-i18n="steps.2.body">Only the tiny Rat swims in rivers and defeats the giant Elephant. Lions and Tigers vault clean across water unless a Rat blocks the lane.</p>
+            <div class="kbd-row">
+              <span class="kbd">🐭 ▸ 🐘</span>
+              <span class="kbd">🦁 🐯 Leap</span>
+              <span class="kbd">Traps</span>
+            </div>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-num">03 · MULTIPLAYER</span>
+            <h3 data-i18n="steps.3.title">Play anywhere over LAN</h3>
+            <p data-i18n="steps.3.body">Challenge 3-tier AI offline, pass-and-play locally, or connect iPhone, Mac, Apple TV, and Vision Pro on the same Wi-Fi with zero accounts.</p>
+            <div class="kbd-row">
+              <span class="kbd">vs AI</span>
+              <span class="kbd">2 Players</span>
+              <span class="kbd">📡 LAN</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Column Asymmetric Bento Grid (Fluid Friction-inspired) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow" data-i18n="bento.eyebrow">Crafted with love</div>
+          <h2 data-i18n="bento.title">Every tiny detail, built natively for Apple.</h2>
+          <p data-i18n="bento.sub">No bloated cross-platform wrappers — pure Swift, SceneKit, 44.1 kHz procedural sound, and Apple MultipeerConnectivity.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Wide Card 1: Cross-Platform LAN -->
+          <article class="bento-card bento-wide bento-mint reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">📡</span>
+              <span class="bento-tag">MultipeerConnectivity</span>
+            </div>
+            <h3 data-i18n="bento.lan.title">True 4-Platform LAN Cross-Play</h3>
+            <p data-i18n="bento.lan.body">Host a room on iPhone and join from Mac, Apple TV, or Vision Pro on the same Wi-Fi. Instant move sync, undo, rematch, and auto-flip for Guest.</p>
+            <div class="bento-widget">
+              <div class="lan-nodes">
+                <div class="lan-node"><span>📱</span><span>iPhone</span></div>
+                <div class="lan-pulse" aria-hidden="true"></div>
+                <div class="lan-node"><span>💻</span><span>Mac</span></div>
+                <div class="lan-pulse" aria-hidden="true"></div>
+                <div class="lan-node"><span>📺</span><span>Apple TV</span></div>
+                <div class="lan-pulse" aria-hidden="true"></div>
+                <div class="lan-node"><span>🥽</span><span>Vision Pro</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wide Card 2: Back-Silhouette Upgraded Models -->
+          <article class="bento-card bento-wide bento-sand reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">🐱</span>
+              <span class="bento-tag">Chibi 3D</span>
+            </div>
+            <h3 data-i18n="bento.models.title">Adorable &amp; Unmistakable From Behind</h3>
+            <p data-i18n="bento.models.body">Chibi blind-box animals with flush team halos, neck scarves, calico markings, and fluffy curled Shiba tails — crystal clear at a glance.</p>
+            <div class="bento-photo">
+              <img src="assets/images/catdog-closeup.jpg" alt="Close-up of Calico Cat, Shiba Inu curled tail, and Elephant" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- Tile 3: 44.1 kHz Voices -->
+          <article class="bento-card bento-blush reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">🔊</span>
+              <span class="bento-tag">44.1 kHz</span>
+            </div>
+            <h3 data-i18n="bento.audio.title">44.1 kHz Voices &amp; Foley</h3>
+            <p data-i18n="bento.audio.body">8 unique animal voices, multi-stage river dive splashes with underwater bubbles, species-matched footsteps, and river leap whooshes.</p>
+            <div class="bento-widget">
+              <div class="wave-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tile 4: 3-Tier AI -->
+          <article class="bento-card bento-lilac reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">🤖</span>
+              <span class="bento-tag">Alpha-Beta</span>
+            </div>
+            <h3 data-i18n="bento.ai.title">3-Tier Smart AI</h3>
+            <p data-i18n="bento.ai.body">Easy for young beginners, Medium for casual tabletop fun, and Master Alpha-Beta search for seasoned tacticians.</p>
+            <div class="bento-widget">
+              <div class="ai-tiers">
+                <span class="ai-tier" data-i18n="bento.ai.t1">Easy</span>
+                <span class="ai-tier active" data-i18n="bento.ai.t2">Medium</span>
+                <span class="ai-tier" data-i18n="bento.ai.t3">Master</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tile 5: Skeletal Walking & Wet Footprints -->
+          <article class="bento-card bento-sky reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">💧</span>
+              <span class="bento-tag">SceneKit</span>
+            </div>
+            <h3 data-i18n="bento.gait.title">Real Skeletal Walking &amp; Wet Footprints</h3>
+            <p data-i18n="bento.gait.body">Every animal walks with its own gait and leaves matching paw prints — even damp blue tracks after climbing out of the river.</p>
+            <div class="bento-widget">
+              <div class="paw-track" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="7" cy="8" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="17" cy="8" r="2.2"/><path d="M12 11c-3.2 0-5.5 2.4-5.5 5 0 1.8 1.4 3 3.2 3 1 0 1.7-.4 2.3-.4s1.3.4 2.3.4c1.8 0 3.2-1.2 3.2-3 0-2.6-2.3-5-5.5-5z"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="opacity:.75"><circle cx="7" cy="8" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="17" cy="8" r="2.2"/><path d="M12 11c-3.2 0-5.5 2.4-5.5 5 0 1.8 1.4 3 3.2 3 1 0 1.7-.4 2.3-.4s1.3.4 2.3.4c1.8 0 3.2-1.2 3.2-3 0-2.6-2.3-5-5.5-5z"/></svg>
+                <span>💧</span>
+                <svg class="wet" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="7" cy="8" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="17" cy="8" r="2.2"/><path d="M12 11c-3.2 0-5.5 2.4-5.5 5 0 1.8 1.4 3 3.2 3 1 0 1.7-.4 2.3-.4s1.3.4 2.3.4c1.8 0 3.2-1.2 3.2-3 0-2.6-2.3-5-5.5-5z"/></svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tile 6: Light & Dark Mode -->
+          <article class="bento-card bento-mint reveal">
+            <div class="bento-top">
+              <span class="bento-icon" aria-hidden="true">◑</span>
+              <span class="bento-tag">Auto Theme</span>
+            </div>
+            <h3 data-i18n="bento.dark.title">Adaptive Light &amp; Dark Mode</h3>
+            <p data-i18n="bento.dark.body">Follows your Apple device automatically: sunlit gallery linen by day, cozy twilight walnut tabletop by night.</p>
+            <div class="bento-widget">
+              <div class="kbd-row">
+                <span class="kbd">☀️ Light</span>
+                <span class="kbd">🌙 Dark</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Platform Interactive Stage -->
+    <section class="section section-band" id="platforms">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <div class="section-eyebrow" data-i18n="platforms.eyebrow">One ecosystem</div>
+          <h2 data-i18n="platforms.title">Feels right at home on every screen you own.</h2>
+          <p data-i18n="platforms.sub">Switch devices below — and toggle Light or Dark Mode in the top bar to preview both real themes live.</p>
+        </div>
+
+        <div class="stage-box reveal">
+          <div class="stage-tabs" role="tablist">
+            <button type="button" class="stage-tab" data-platform="ios">📱 <span data-i18n="platforms.tab.ios">iPhone &amp; iPad</span></button>
+            <button type="button" class="stage-tab active" data-platform="mac">💻 <span data-i18n="platforms.tab.mac">Mac</span></button>
+            <button type="button" class="stage-tab" data-platform="tv">📺 <span data-i18n="platforms.tab.tv">Apple TV</span></button>
+            <button type="button" class="stage-tab" data-platform="vision">🥽 <span data-i18n="platforms.tab.vision">Vision Pro</span></button>
+          </div>
+
+          <div class="stage-viewport">
+            <div class="stage-frame">
+              <img
+                id="stage-img"
+                src="assets/images/mac-light.jpg"
+                data-light-src="assets/images/mac-light.jpg"
+                data-dark-src="assets/images/mac-dark.jpg"
+                alt="Jungle Gambit platform preview"
+              />
+            </div>
+
+            <div class="stage-meta">
+              <h3 id="stage-title">Native AppKit desktop board</h3>
+              <p id="stage-desc">Whisper-light ~5.5 MB native Mac app with full trackpad, mouse, and keyboard shortcut support.</p>
+              <ul class="stage-bullets" id="stage-bullets"></ul>
+              <a class="btn-secondary" href="help.html#controls" data-i18n="help.toc.controls">Platform Controls</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 8-Animal Food Chain & Voice Explorer -->
+    <section class="section" id="animals">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <div class="section-eyebrow" data-i18n="animals.eyebrow">8-Animal Roster</div>
+          <h2 data-i18n="animals.title">Meet the adorable jungle squad.</h2>
+          <p data-i18n="animals.sub">Tap any animal to inspect its rank, movement style, and play its synthesized voice right here.</p>
+        </div>
+
+        <div class="roster-grid reveal" id="roster-grid"></div>
+
+        <div class="animal-detail reveal">
+          <div class="animal-detail-main">
+            <div class="animal-big-badge" id="animal-detail-emoji" aria-hidden="true">🐘</div>
+            <div>
+              <h3 id="animal-detail-title">#8 Elephant</h3>
+              <p id="animal-detail-desc"></p>
+            </div>
+          </div>
+
+          <button type="button" class="btn-voice" id="animal-voice-btn">
+            <span aria-hidden="true">🔊</span>
+            <span data-i18n="animals.playVoice">Play Voice</span>
+          </button>
+        </div>
+
+        <p style="text-align:center; margin-top:18px; color:var(--ink-tertiary); font-size:14px; font-weight:600;" data-i18n="animals.chain">
+          Food Chain: 8 Elephant ▸ 7 Lion ▸ 6 Tiger ▸ 5 Leopard ▸ 4 Wolf ▸ 3 Dog ▸ 2 Cat ▸ 1 Rat ▸ 8 Elephant!
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ Section (TextSniper clean cards) -->
+    <section class="section section-band" id="faq">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <div class="section-eyebrow" data-i18n="faq.eyebrow">Quick Answers</div>
+          <h2 data-i18n="faq.title">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-card" open>
+            <summary data-i18n="faq.q1">Is Jungle Gambit really free?</summary>
+            <p data-i18n="faq.a1">Yes — 100% free with no ads, no subscriptions, no loot boxes, and no account required. Just launch and play.</p>
+          </details>
+
+          <details class="faq-card">
+            <summary data-i18n="faq.q2">Can an iPhone play LAN multiplayer against a Mac or Apple TV?</summary>
+            <p data-i18n="faq.a2">Yes! All four Apple platforms (iOS/iPadOS, macOS, tvOS, visionOS) share the exact same Apple MultipeerConnectivity protocol. Connect to the same Wi-Fi, tap LAN, host a room on one device, and join from the other.</p>
+          </details>
+
+          <details class="faq-card">
+            <summary data-i18n="faq.q3">Does Jungle Gambit follow Light and Dark Mode?</summary>
+            <p data-i18n="faq.a3">Yes. Both the native Apple apps and this website automatically adapt to your system Light or Dark appearance — including the 3D tabletop studio lighting.</p>
+          </details>
+
+          <details class="faq-card">
+            <summary data-i18n="faq.q4">Is it safe for children?</summary>
+            <p data-i18n="faq.a4">Absolutely. Jungle Gambit collects zero personal data, shows zero ads, contains no external chat or online strangers, and only uses local Wi-Fi when you explicitly open a LAN room.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Band -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-card reveal">
+          <img
+            src="assets/images/icon-light.png"
+            data-light-src="assets/images/icon-light.png"
+            data-dark-src="assets/images/icon-dark.png"
+            alt="Jungle Gambit App Icon"
+            width="76"
+            height="76"
+          />
+          <h2 data-i18n="cta.title">Ready for a charming tabletop duel?</h2>
+          <p data-i18n="cta.sub">Free on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro. Zero ads, zero tracking, pure joyful strategy.</p>
+          <div class="cta-actions">
+            <a class="btn-primary" href="help.html#lan">
+              <span aria-hidden="true"></span>
+              <span data-i18n="hero.cta.primary">Join TestFlight Beta</span>
+            </a>
+            <a class="btn-secondary" href="help.html" data-i18n="cta.help">Open Help Center</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Airy Centered Footer (Fluid Friction style) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <button type="button" class="footer-top-pill" data-scroll-top>
+        <span>↑</span>
+        <span data-i18n="footer.top">Back to top</span>
+      </button>
+
+      <div class="footer-links">
+        <a href="index.html#features" data-i18n="nav.features">Features</a>
+        <a href="index.html#platforms" data-i18n="nav.platforms">Platforms</a>
+        <a href="index.html#animals" data-i18n="nav.animals">Animals</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="https://github.com/qq345386817/jungle-gambit" target="_blank" rel="noopener">GitHub</a>
+      </div>
+
+      <div class="footer-langs" id="footer-langs" aria-label="Language Switcher"></div>
+
+      <a class="footer-pledge" href="privacy.html" data-i18n="footer.pledge">No ads. No tracking. 100% free forever.</a>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 Jungle Gambit · Crafted independently for Apple platforms.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll-Progress Back-to-Top Ring -->
+  <button type="button" class="scroll-top-ring" id="scroll-top-ring" data-scroll-top aria-label="Back to top">
+    <svg viewBox="0 0 46 46" aria-hidden="true">
+      <circle class="track" cx="23" cy="23" r="20"></circle>
+      <circle class="prog" cx="23" cy="23" r="20"></circle>
+    </svg>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
