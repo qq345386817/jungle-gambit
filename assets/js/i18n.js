@@ -181,7 +181,7 @@
       "help.trouble.li2": "Wi-Fi Client Isolation: Public/hotel Wi-Fi networks sometimes block device-to-device Bonjour discovery. Switch to a home Wi-Fi network or personal hotspot.",
       "help.trouble.li3": "Keep both devices on the latest Jungle Gambit build so all move packets stay cleanly synchronized.",
       "help.contact.h": "5. Need More Help?",
-      "help.contact.p": "Found a bug or have a suggestion to make Jungle Gambit even cuter? Open an issue on GitHub or reach out directly anytime.",
+      "help.contact.p": "Found a bug or have a suggestion to make Jungle Gambit even cuter? Email us anytime at cameoshell09@gmail.com or open an issue on GitHub.",
       "help.contact.btn": "Open GitHub Issues",
 
       /* Privacy Policy */
@@ -203,7 +203,7 @@
       "priv.s4.h": "4. Website Privacy",
       "priv.s4.p": "This official website uses zero cookies, zero advertising scripts, and zero third-party analytics trackers. Only your optional theme (Light/Dark/System) and language preference are saved locally in your browser's localStorage so pages remember your choice.",
       "priv.s5.h": "5. Changes & Contact",
-      "priv.s5.p": "If we ever update this Privacy Policy, the revised version will always be published at this page with an updated effective date. For any privacy questions, please contact the developer via the official Jungle Gambit repository on GitHub.",
+      "priv.s5.p": "If we ever update this Privacy Policy, the revised version will always be published at this page with an updated effective date. For any privacy questions, please email cameoshell09@gmail.com.",
     },
 
     "zh-Hans": {
@@ -368,7 +368,7 @@
       "help.trouble.li2": "避免公共 Wi-Fi AP 隔离：部分酒店或商场 Wi-Fi 会禁止局域网设备互相发现，建议改用家庭 Wi-Fi 或手机个人热点。",
       "help.trouble.li3": "请确保两台设备均已更新至最新版本，以获得最佳同步体验。",
       "help.contact.h": "5. 联系我们",
-      "help.contact.p": "如果您发现了问题，或有任何让小动物更可爱的创意建议，欢迎在 GitHub 仓库提交反馈。",
+      "help.contact.p": "如果您发现了问题，或有任何让小动物更可爱的创意建议，欢迎发送邮件至 cameoshell09@gmail.com 或在 GitHub 仓库提交反馈。",
       "help.contact.btn": "前往 GitHub 反馈",
 
       "priv.title": "隐私协议",
@@ -389,7 +389,7 @@
       "priv.s4.h": "4. 官网隐私说明",
       "priv.s4.p": "本官方网站不使用任何 Cookie、广告脚本或第三方访问追踪工具。网站仅在您浏览器的本地存储（localStorage）中保存您手动选择的深浅色偏好与语言设置。",
       "priv.s5.h": "5. 协议更新与联系方式",
-      "priv.s5.p": "如本隐私协议未来有任何更新，我们将在此页面公布最新版本并更新生效日期。如有任何隐私相关疑问，欢迎通过 Jungle Gambit 官方 GitHub 仓库联系开发者。",
+      "priv.s5.p": "如本隐私协议未来有任何更新，我们将在此页面公布最新版本并更新生效日期。如有任何隐私相关疑问，请发送邮件至 cameoshell09@gmail.com 联系开发者。",
     },
 
     "zh-Hant": {
@@ -554,7 +554,7 @@
       "help.trouble.li2": "避免使用封鎖裝置互通的公共 Wi-Fi，改用家用 Wi-Fi 或個人熱點。",
       "help.trouble.li3": "確保兩台裝置皆已更新至最新版本。",
       "help.contact.h": "5. 聯絡開發者",
-      "help.contact.p": "歡迎前往 GitHub 專案提交建議或回報問題。",
+      "help.contact.p": "若您發現問題或有任何建議，歡迎來信至 cameoshell09@gmail.com，或前往 GitHub 專案提交回報。",
       "help.contact.btn": "前往 GitHub 回報",
 
       "priv.title": "隱私權政策",
@@ -575,7 +575,7 @@
       "priv.s4.h": "4. 網站隱私說明",
       "priv.s4.p": "本官網不使用任何 Cookie 或第三方追蹤腳本，僅以瀏覽器 localStorage 本機記住您的深淺色與語言偏好。",
       "priv.s5.h": "5. 更新與聯絡方式",
-      "priv.s5.p": "若政策有更新將公布於本頁；如有疑問歡迎透過 Jungle Gambit 官方 GitHub 倉庫聯絡開發者。",
+      "priv.s5.p": "若政策有更新將公布於本頁；如有任何隱私疑問，請來信至 cameoshell09@gmail.com 聯絡開發者。",
     },
 
     ja: {
@@ -740,7 +740,7 @@
       "help.trouble.li2": "ホテルやカフェなどの公衆Wi-Fiは端末間通信を遮断する場合があります。ご自宅Wi-Fiまたはテザリングをお試しください。",
       "help.trouble.li3": "両端末を最新バージョンにアップデートしてください。",
       "help.contact.h": "5. サポート＆ご意見",
-      "help.contact.p": "不具合の報告やご要望は GitHub の Issue からお気軽にお寄せください。",
+      "help.contact.p": "不具合の報告やご要望は cameoshell09@gmail.com までメールいただくか、GitHub の Issue よりお気軽にお寄せください。",
       "help.contact.btn": "GitHub で問い合わせる",
 
       "priv.title": "プライバシーポリシー",
@@ -761,7 +761,7 @@
       "priv.s4.h": "4. 本ウェブサイトのプライバシー",
       "priv.s4.p": "本公式サイトはCookie、広告スクリプト、第三者アクセス解析を使用しません。テーマ（ライト／ダーク）と言語選択のみをブラウザのlocalStorageにローカル保存します。",
       "priv.s5.h": "5. 改定およびお問い合わせ",
-      "priv.s5.p": "本ポリシーを改定する場合は本ページにて発効日とともに公開します。ご質問は公式GitHubリポジトリよりお問い合わせください。",
+      "priv.s5.p": "本ポリシーを改定する場合は本ページにて発効日とともに公開します。プライバシーに関するご質問は cameoshell09@gmail.com までお問い合わせください。",
     },
 
     ko: {
@@ -926,7 +926,7 @@
       "help.trouble.li2": "기기 간 통신을 차단하는 공용 Wi-Fi 대신 가정용 Wi-Fi 또는 개인용 핫스팟을 사용해 보세요.",
       "help.trouble.li3": "두 기기 모두 최신 버전으로 업데이트해 주세요.",
       "help.contact.h": "5. 추가 지원",
-      "help.contact.p": "버그 제보나 아이디어가 있다면 GitHub 저장소에 언제든 남겨 주세요.",
+      "help.contact.p": "버그 제보나 아이디어가 있다면 cameoshell09@gmail.com 으로 메일을 보내주시거나 GitHub 저장소에 남겨 주세요.",
       "help.contact.btn": "GitHub 이슈 열기",
 
       "priv.title": "개인정보 처리방침",
@@ -947,7 +947,7 @@
       "priv.s4.h": "4. 웹사이트 개인정보 보호",
       "priv.s4.p": "이 웹사이트는 쿠키나 제3자 분석 스크립트를 사용하지 않으며, 테마와 언어 선택만 브라우저 localStorage에 로컬 저장합니다.",
       "priv.s5.h": "5. 변경 및 문의",
-      "priv.s5.p": "방침이 변경될 경우 이 페이지에 시행일과 함께 공지합니다. 문의 사항은 공식 GitHub 저장소를 이용해 주세요.",
+      "priv.s5.p": "방침이 변경될 경우 이 페이지에 시행일과 함께 공지합니다. 개인정보 관련 문의는 cameoshell09@gmail.com 으로 연락해 주세요.",
     },
 
     fr: {
@@ -1112,7 +1112,7 @@
       "help.trouble.li2": "Certains Wi-Fi publics isolent les appareils : préférez un Wi-Fi domestique ou un partage de connexion.",
       "help.trouble.li3": "Gardez les deux appareils à jour sur la dernière version.",
       "help.contact.h": "5. Besoin d'aide ?",
-      "help.contact.p": "Signalez un bug ou partagez vos idées directement sur notre dépôt GitHub.",
+      "help.contact.p": "Signalez un bug ou partagez vos idées par e-mail à cameoshell09@gmail.com ou sur notre dépôt GitHub.",
       "help.contact.btn": "Ouvrir GitHub Issues",
 
       "priv.title": "Politique de confidentialité",
@@ -1133,7 +1133,7 @@
       "priv.s4.h": "4. Confidentialité du site web",
       "priv.s4.p": "Ce site n'utilise ni cookies ni traceurs. Seuls votre thème et votre langue sont mémorisés localement dans localStorage.",
       "priv.s5.h": "5. Modifications & Contact",
-      "priv.s5.p": "Toute mise à jour sera publiée sur cette page. Pour nous contacter, rendez-vous sur le dépôt GitHub officiel de Jungle Gambit.",
+      "priv.s5.p": "Toute mise à jour sera publiée sur cette page. Pour toute question liée à la confidentialité, écrivez à cameoshell09@gmail.com.",
     },
 
     de: {
@@ -1298,7 +1298,7 @@
       "help.trouble.li2": "Öffentliche WLANs blockieren teils Geräte-zu-Geräte-Kommunikation. Nutze Heim-WLAN oder Hotspot.",
       "help.trouble.li3": "Beide Geräte auf der neuesten App-Version halten.",
       "help.contact.h": "5. Support",
-      "help.contact.p": "Fehler entdeckt oder Ideen? Melde dich jederzeit über GitHub Issues.",
+      "help.contact.p": "Fehler entdeckt oder Ideen? Schreib jederzeit an cameoshell09@gmail.com oder öffne ein Ticket bei GitHub Issues.",
       "help.contact.btn": "GitHub Issues öffnen",
 
       "priv.title": "Datenschutzerklärung",
@@ -1319,7 +1319,7 @@
       "priv.s4.h": "4. Website-Datenschutz",
       "priv.s4.p": "Diese Website setzt keine Cookies und keine Tracker ein. Nur deine Design- und Sprachwahl wird lokal in localStorage gespeichert.",
       "priv.s5.h": "5. Änderungen & Kontakt",
-      "priv.s5.p": "Aktualisierungen erscheinen stets auf dieser Seite. Bei Fragen erreichst du den Entwickler über das offizielle GitHub-Repository.",
+      "priv.s5.p": "Aktualisierungen erscheinen stets auf dieser Seite. Bei Fragen zum Datenschutz erreichst du uns per E-Mail an cameoshell09@gmail.com.",
     },
 
     "es-MX": {
@@ -1484,7 +1484,7 @@
       "help.trouble.li2": "Algunas redes Wi-Fi públicas bloquean la conexión entre dispositivos; usa Wi-Fi de casa o hotspot.",
       "help.trouble.li3": "Mantén ambos dispositivos en la versión más reciente.",
       "help.contact.h": "5. ¿Necesitas ayuda?",
-      "help.contact.p": "Reporta errores o comparte sugerencias en nuestro repositorio de GitHub.",
+      "help.contact.p": "Reporta errores o comparte sugerencias escribiendo a cameoshell09@gmail.com o en nuestro repositorio de GitHub.",
       "help.contact.btn": "Abrir GitHub Issues",
 
       "priv.title": "Política de privacidad",
@@ -1505,7 +1505,7 @@
       "priv.s4.h": "4. Privacidad del sitio web",
       "priv.s4.p": "Este sitio no usa cookies ni rastreadores; solo guarda tu tema e idioma en el localStorage de tu navegador.",
       "priv.s5.h": "5. Cambios y contacto",
-      "priv.s5.p": "Cualquier cambio se publicará en esta página. Contáctanos mediante el repositorio oficial de Jungle Gambit en GitHub.",
+      "priv.s5.p": "Cualquier cambio se publicará en esta página. Para consultas de privacidad, escríbenos a cameoshell09@gmail.com.",
     },
   };
 
