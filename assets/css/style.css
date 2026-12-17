@@ -817,7 +817,7 @@ button, select { font-family: inherit; }
   width: 100%;
   height: 190px;
   object-fit: cover;
-  object-position: center 72%;
+  object-position: center 42%;
 }
 .wave-bars {
   display: flex;
@@ -1241,6 +1241,7 @@ button, select { font-family: inherit; }
   display: flex;
   flex-direction: column;
   gap: 32px;
+  min-width: 0;
 }
 .doc-card {
   padding: 30px;
@@ -1463,7 +1464,7 @@ button, select { font-family: inherit; }
   .bento-grid { grid-template-columns: repeat(2, 1fr); }
   .stage-viewport { grid-template-columns: 1fr; }
   .roster-grid { grid-template-columns: repeat(4, 1fr); }
-  .doc-grid { grid-template-columns: 1fr; }
+  .doc-grid { grid-template-columns: minmax(0, 1fr); }
   .doc-toc { position: static; flex-direction: row; flex-wrap: wrap; }
   .doc-toc-title { width: 100%; }
 }
