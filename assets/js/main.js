@@ -13,6 +13,13 @@
       descKey: "platforms.ios.desc",
       bullets: ["platforms.ios.b1", "platforms.ios.b2", "platforms.ios.b3"],
     },
+    ipad: {
+      light: "assets/images/ipad-light.jpg",
+      dark: "assets/images/ipad-dark.jpg",
+      titleKey: "platforms.ipad.title",
+      descKey: "platforms.ipad.desc",
+      bullets: ["platforms.ipad.b1", "platforms.ipad.b2", "platforms.ipad.b3"],
+    },
     mac: {
       light: "assets/images/mac-light.jpg",
       dark: "assets/images/mac-dark.jpg",

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jungle-gambit.luopeike.com/sitemap.xml
+# AI & LLM reference index: https://jungle-gambit.luopeike.com/llms.txt

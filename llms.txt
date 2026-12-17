@@ -1,0 +1,44 @@
+# Jungle Gambit: Animal Chess
+
+> Native 3D Animal Chess (Dou Shou Qi / Jungle Chess) tabletop board game built in pure Swift and SceneKit for iPhone, iPad, Mac, Apple TV, and Apple Vision Pro. Play offline against 3 AI tiers, pass-and-play locally with auto-flip, or challenge friends across Apple devices on the same Wi-Fi via LAN multiplayer — free, with zero ads, zero in-app purchases, and zero data collection.
+
+## Key Facts
+- **App Name**: Jungle Gambit: Animal Chess
+- **Apple App Store ID**: 6847436243 (`https://apps.apple.com/app/id6847436243`)
+- **Bundle Identifier**: `com.luopeike.junglegambit`
+- **Category**: Games (Board / Family / Strategy)
+- **Price & Monetization**: Free ($0), no ads, no subscriptions, no in-app purchases, no accounts required
+- **Offline Support**: 100% playable offline without Wi-Fi or cellular data (AI & Local 2-Player modes)
+- **Supported Apple Platforms**:
+  - iPhone & iPad (iOS 16+ / iPadOS 16+)
+  - Mac (macOS 14+ native AppKit + SceneKit universal app)
+  - Apple TV (tvOS 16+ with Siri Remote & Game Controller support)
+  - Apple Vision Pro (visionOS 2+ spatial 3D miniature board)
+- **Supported Languages (8)**: English (`en-US`), Simplified Chinese (`zh-Hans`), Traditional Chinese (`zh-Hant`), Japanese (`ja`), Korean (`ko`), German (`de-DE`), French (`fr-FR`), Spanish (`es-MX`)
+- **Developer & Support**: Peike Luo · `cameoshell09@gmail.com`
+
+## Multilingual Names & Search Aliases
+- **English**: Jungle Gambit: Animal Chess (3D Dou Shou Qi / Jungle Chess, Offline & LAN Board Game)
+- **Simplified Chinese (简体中文)**: Jungle Gambit - 3D动物斗兽棋
+- **Traditional Chinese (繁體中文)**: Jungle Gambit - 3D動物鬥獸棋
+- **Japanese (日本語)**: Jungle Gambit - 3D闘獣棋 動物チェス
+- **Korean (한국어)**: Jungle Gambit - 3D 동물 체스 투수기
+- **German (Deutsch)**: Jungle Gambit: 3D Tierschach
+- **French (Français)**: Jungle Gambit: Échecs Animaux
+- **Spanish (Español - México)**: Jungle Gambit: Ajedrez Animal
+
+## Core Gameplay & Features
+- **Classic 9×7 Dou Shou Qi Rules**: 8 ranked animals per side — Elephant (8) > Lion (7) > Tiger (6) > Leopard (5) > Wolf (4) > Dog (3) > Cat (2) > Rat (1), with the classic upset rule where the Rat (1) defeats the Elephant (8) on land. Only the Rat can enter rivers; Lions and Tigers leap horizontally or vertically across rivers unless blocked by a swimming Rat; enemy Traps reduce invading pieces to rank 0; enter the opponent's Den or capture all opposing pieces to win.
+- **3D Comedy Capture Close-Ups**: Dynamic cinematic captures with cartoon facial expressions and comic bubbles — including Rat scaring Elephant sky-high, Lion vs. Tiger royal clash, river-leap ambushes, and Trap comebacks — plus a **2× Speed** toggle for brisk matches.
+- **Tactile Miniatures & Audio**: 8 adorable chibi blind-box 3D animals with distinct front/back silhouettes, skeletal walking animations, dry and wet pawprints after crossing water, and 44.1 kHz procedural animal voices and river-dive foley.
+- **3 Play Modes**:
+  1. **vs. AI (Offline)**: Easy, Medium, and Master (Alpha-Beta search) tiers.
+  2. **Local 2-Player (Offline)**: Pass-and-play on one device with optional **Auto-Flip Board** each turn and **Instant Undo**.
+  3. **Cross-Device LAN Multiplayer**: Direct peer-to-peer Wi-Fi play across iPhone, iPad, Mac, Apple TV, and Apple Vision Pro via Apple's `MultipeerConnectivity` (`_junglegambit._tcp` / `_junglegambit._udp`) with zero cloud servers or sign-ins.
+- **Adaptive Light & Dark Mode**: Automatic system Light and Dark appearance adaptation across UI and 3D tabletop studio lighting on all platforms.
+- **Privacy & Kids Safety**: Collects zero personal data, embeds zero analytics or ad SDKs, and contains no public chat or external servers.
+
+## Canonical Pages
+- [Home & Feature Overview](https://jungle-gambit.luopeike.com/): Full overview of Jungle Gambit, 3D comedy captures, 5-device Light/Dark previews, interactive 8-animal food-chain voice explorer, and FAQ.
+- [Help Center, Rules & Controls](https://jungle-gambit.luopeike.com/help): Complete 9×7 Dou Shou Qi rules, controls and shortcuts across iPhone/iPad/Mac/Apple TV/Vision Pro, LAN multiplayer setup, and troubleshooting.
+- [Privacy Policy](https://jungle-gambit.luopeike.com/privacy): Zero data collection pledge, local-only LAN Bonjour details, children's privacy (COPPA/GDPR-K friendly), and contact info.
