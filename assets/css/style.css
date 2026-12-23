@@ -1048,6 +1048,134 @@ button, select { font-family: inherit; }
 }
 .animal-detail-main {
   display: flex;
+}
+/* ==========================================================================
+   8. Gambit Parlor v2.0 — 4-Game Interactive Explorer & Pricing Strip
+   ========================================================================== */
+.parlor-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.parlor-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 18px 14px;
+  border-radius: 22px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: transform 0.24s var(--ease-spring), border-color 0.22s, background-color 0.22s, box-shadow 0.22s;
+}
+.parlor-tab:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+.parlor-tab.active {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px -10px var(--emerald-border);
+}
+.parlor-tab-emoji { font-size: 30px; line-height: 1; }
+.parlor-tab-name { font-size: 15px; font-weight: 700; }
+.parlor-tab-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-tertiary);
+}
+.parlor-card {
+  padding: 28px 32px;
+  border-radius: var(--r-xl);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: 24px;
+  align-items: center;
+}
+.parlor-card h3 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.02em; }
+.parlor-card p { margin: 0 0 14px; color: var(--ink-secondary); font-size: 15.5px; }
+.parlor-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.parlor-spec-pill {
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+.parlor-spec-pill.free {
+  background: var(--emerald-soft);
+  color: var(--emerald);
+  border-color: var(--emerald-border);
+}
+.parlor-spec-pill.pass {
+  background: rgba(202, 138, 4, 0.14);
+  color: var(--amber);
+  border-color: rgba(202, 138, 4, 0.35);
+}
+.parlor-sfx-box {
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--bg-band);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+.parlor-sfx-glyph { font-size: 44px; line-height: 1; }
+.pass-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 28px;
+}
+.pass-box {
+  padding: 26px 28px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.pass-box.gold {
+  border-color: var(--amber);
+  background: linear-gradient(180deg, rgba(202, 138, 4, 0.08), var(--surface));
+}
+.pass-box h3 { margin: 0 0 8px; font-size: 20px; }
+.pass-box ul { margin: 12px 0 0; padding-left: 18px; color: var(--ink-secondary); font-size: 14.5px; display: flex; flex-direction: column; gap: 8px; }
+.pass-price-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  margin-bottom: 10px;
+  background: var(--emerald-soft);
+  color: var(--emerald);
+}
+.pass-box.gold .pass-price-tag {
+  background: rgba(202, 138, 4, 0.16);
+  color: var(--amber);
+}
+@media (max-width: 860px) {
+  .parlor-tabs { grid-template-columns: repeat(2, 1fr); }
+  .parlor-card, .pass-compare-grid { grid-template-columns: 1fr; }
+}
   align-items: center;
   gap: 20px;
   flex: 1;

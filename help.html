@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Help Center, Rules &amp; LAN Guide — Jungle Gambit: Animal Chess</title>
-  <meta name="description" content="Complete 9×7 Animal Chess (Dou Shou Qi) rules, controls and shortcuts on iPhone, iPad, Mac, Apple TV &amp; Vision Pro, 3D comedy captures, 2× speed, and LAN multiplayer guide." />
+  <title>Help Center, Rules &amp; Multiplayer — Gambit Parlor</title>
+  <meta name="description" content="Complete rules for Chess (8×8 FIDE), Xiangqi (10×9), Go (9/13/19), and Animal Chess (9×7), plus controls across iPhone, iPad, Mac, Apple TV &amp; Vision Pro, SharePlay, LAN, and Restore Purchases." />
   <meta name="apple-itunes-app" content="app-id=6847436243" />
-  <meta property="og:site_name" content="Jungle Gambit" />
-  <meta property="og:title" content="Help Center &amp; Rules — Jungle Gambit: Animal Chess" />
-  <meta property="og:description" content="Learn 9×7 Dou Shou Qi rules, touch/mouse/remote/spatial controls, 2× speed &amp; auto-flip settings, and cross-device Apple LAN multiplayer." />
+  <meta property="og:site_name" content="Gambit Parlor" />
+  <meta property="og:title" content="Help Center &amp; 4-Game Rules — Gambit Parlor" />
+  <meta property="og:description" content="Rules, shortcuts (⌘K / ⌘Y), SharePlay &amp; LAN setup, and Pass restore guide for Gambit Parlor." />
   <meta property="og:url" content="https://jungle-gambit.luopeike.com/help" />
   <meta property="og:image" content="https://jungle-gambit.luopeike.com/assets/images/og-cover.jpg" />
   <meta property="og:type" content="article" />
@@ -22,45 +22,11 @@
     "@graph": [
       {
         "@type": "HowTo",
-        "name": "How to Play Jungle Gambit (Animal Chess / Dou Shou Qi) & Cross-Device LAN Multiplayer",
-        "description": "Quick rules and local Wi-Fi multiplayer setup for Jungle Gambit across iPhone, iPad, Mac, Apple TV, and Apple Vision Pro.",
+        "name": "How to Switch Games & Visual Modes in Gambit Parlor",
         "step": [
-          {
-            "@type": "HowToStep",
-            "name": "Learn the 8-Animal Food Chain",
-            "text": "Elephant (8) > Lion (7) > Tiger (6) > Leopard (5) > Wolf (4) > Dog (3) > Cat (2) > Rat (1), and the Rat (1) defeats the Elephant (8) on land."
-          },
-          {
-            "@type": "HowToStep",
-            "name": "Use Rivers, Traps, and Dens",
-            "text": "Only the Rat swims in rivers; Lions and Tigers leap horizontally or vertically across water unless a Rat blocks the path; enemy Traps lower any invader to rank 0; enter your opponent's Den to win."
-          },
-          {
-            "@type": "HowToStep",
-            "name": "Host or Join a Cross-Device LAN Match",
-            "text": "Connect both Apple devices to the same Wi-Fi, open Settings -> LAN, tap Host Room on one device, and tap Join from Nearby Rooms on the second device."
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why can't my device see a nearby LAN room?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ensure Local Network permission is enabled in System Settings -> Privacy & Security -> Local Network -> Jungle Gambit, connect both devices to the same home Wi-Fi or personal hotspot (avoid public Wi-Fi with client isolation), and keep both devices updated."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What keyboard shortcuts does Jungle Gambit support on Mac?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "On macOS, use Command+Z to Undo, Command+N for New Game, Command+L for LAN Lobby, Command+, for Settings, R to Reset camera, F to Flip camera, and Esc to close overlays."
-            }
-          }
+          { "@type": "HowToStep", "name": "Open Parlor Hall", "text": "Tap the 2x2 grid icon (or press Cmd+K on Mac) to switch between Chess, Xiangqi, Go, and Animal Chess." },
+          { "@type": "HowToStep", "name": "Toggle Figurines vs Classic Pieces", "text": "Tap the style switch icon (or press Cmd+Y on Mac) to flip live between 3D Figurines and Classic wooden pieces / Yunzi stones." },
+          { "@type": "HowToStep", "name": "Play LAN or SharePlay", "text": "Open Settings -> Multiplayer to host or join on local Wi-Fi or start FaceTime SharePlay. Friends always join free." }
         ]
       }
     ]
@@ -74,45 +40,33 @@
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img
-          class="brand-icon"
-          src="assets/images/icon-light.png"
-          data-light-src="assets/images/icon-light.png"
-          data-dark-src="assets/images/icon-dark.png"
-          alt="Jungle Gambit Icon"
-          width="32"
-          height="32"
-        />
-        <span>Jungle Gambit</span>
+        <img class="brand-icon" src="assets/images/icon-light.png" data-light-src="assets/images/icon-light.png" data-dark-src="assets/images/icon-dark.png" alt="Gambit Parlor Icon" width="32" height="32" />
+        <span data-i18n="brand.name">Gambit Parlor</span>
       </a>
-
       <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#games" data-i18n="nav.games">Games</a>
         <a href="index.html#features" data-i18n="nav.features">Features</a>
         <a href="index.html#platforms" data-i18n="nav.platforms">Platforms</a>
-        <a href="index.html#animals" data-i18n="nav.animals">Animals</a>
         <a href="help.html" class="active" data-i18n="nav.help">Help</a>
         <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
-
       <div class="header-actions">
         <label class="control-pill" title="Language">
           <span aria-hidden="true">🌐</span>
           <select id="lang-select" class="lang-select" aria-label="Language"></select>
         </label>
-
         <button type="button" id="theme-toggle-btn" class="control-pill" title="Theme: System / Light / Dark">
           <span id="theme-toggle-icon" aria-hidden="true">◑</span>
         </button>
-
         <a class="btn-nav-cta" href="https://apps.apple.com/app/id6847436243" target="_blank" rel="noopener" data-i18n="nav.cta">Play Free</a>
-
         <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
 
   <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
-    <a href="index.html" data-i18n="nav.features">Features</a>
+    <a href="index.html#games" data-i18n="nav.games">Games</a>
+    <a href="index.html#features" data-i18n="nav.features">Features</a>
     <a href="help.html" data-i18n="nav.help">Help</a>
     <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
   </nav>
@@ -121,8 +75,8 @@
     <section class="doc-hero">
       <div class="container">
         <div class="section-eyebrow" data-i18n="nav.help">Help</div>
-        <h1 data-i18n="help.title">Help Center &amp; Complete Guide</h1>
-        <p data-i18n="help.sub">Everything you need to master the 9×7 Jungle Gambit rules, platform controls, 3D comedy captures, and cross-platform LAN multiplayer.</p>
+        <h1 data-i18n="help.title">Help Center &amp; 4-Game Guide</h1>
+        <p data-i18n="help.sub">Rules for Chess, Xiangqi, Go, and Animal Chess — plus platform shortcuts, SharePlay/LAN multiplayer, and Pass restoration.</p>
       </div>
     </section>
 
@@ -131,57 +85,67 @@
         <div class="doc-grid">
           <aside class="doc-toc" aria-label="Table of Contents">
             <div class="doc-toc-title" data-i18n="help.toc">On this page</div>
-            <a href="#rules" data-i18n="help.toc.rules">Game Rules</a>
+            <a href="#rules-chess" data-i18n="help.toc.chess">Chess Rules</a>
+            <a href="#rules-xiangqi" data-i18n="help.toc.xiangqi">Xiangqi Rules</a>
+            <a href="#rules-go" data-i18n="help.toc.go">Go Rules</a>
+            <a href="#rules-jungle" data-i18n="help.toc.jungle">Animal Chess Rules</a>
             <a href="#controls" data-i18n="help.toc.controls">Platform Controls</a>
-            <a href="#lan" data-i18n="help.toc.lan">LAN Multiplayer</a>
-            <a href="#troubleshoot" data-i18n="help.toc.troubleshoot">Troubleshooting</a>
-            <a href="#contact" data-i18n="help.toc.contact">Contact Support</a>
+            <a href="#lan" data-i18n="help.toc.lan">SharePlay &amp; LAN</a>
+            <a href="#restore" data-i18n="help.toc.restore">Restore &amp; Support</a>
           </aside>
 
           <div class="doc-content">
-            <article class="doc-card" id="rules">
-              <h2 data-i18n="help.rules.h">1. Classic 9×7 Dou Shou Qi Rules</h2>
-              <p data-i18n="help.rules.p1">Each player commands 8 ranked animals on a 9×7 jungle board. Win by marching any piece into your opponent's Den (top/bottom center gate) or capturing all opposing pieces.</p>
-              <ul>
-                <li data-i18n="help.rules.li1">Rank Hierarchy: Elephant (8) &gt; Lion (7) &gt; Tiger (6) &gt; Leopard (5) &gt; Wolf (4) &gt; Dog (3) &gt; Cat (2) &gt; Rat (1). Equal or higher ranks capture lower ranks.</li>
-                <li data-i18n="help.rules.li2">Giant Slayer: The Rat (1) can capture the Elephant (8) on land — and the Elephant cannot capture the Rat!</li>
-                <li data-i18n="help.rules.li3">Rivers &amp; Swimming: Only the Rat can enter the two 3×2 water zones. A Rat inside the river cannot capture a piece on land, and land animals cannot capture a Rat in water (only two Rats in water can capture each other).</li>
-                <li data-i18n="help.rules.li4">River Leap: Lions (7) and Tigers (6) can jump cleanly over a river horizontally or vertically in one move, unless any Rat is swimming in the intervening water squares.</li>
-                <li data-i18n="help.rules.li5">Traps &amp; Dens: Stepping onto an opponent's Trap (3 tiles around their Den) reduces that piece's rank to 0 so any enemy can capture it. You may never enter your own Den.</li>
-              </ul>
+            <article class="doc-card" id="rules-chess">
+              <h2 data-i18n="help.chess.h">1. Chess (8×8 FIDE Rules)</h2>
+              <p data-i18n="help.chess.p">Checkmate the opposing King using full official FIDE rules: castling (checked for clear path &amp; non-attacked transit squares), en passant (including horizontal pin validation), 4-choice pawn promotion picker, stalemate, insufficient material, 3-fold repetition, and 50-move draw.</p>
+            </article>
+
+            <article class="doc-card" id="rules-xiangqi">
+              <h2 data-i18n="help.xiangqi.h">2. Xiangqi (10×9 Chinese Chess)</h2>
+              <p data-i18n="help.xiangqi.p">Played on line intersections with the Chu-Han river and 9-palace walls. Features Flying General prohibition, hobbling Horse leg, blocking Elephant eye &amp; river boundary, Cannon single-screen leap capture, river-crossing Soldier boost, and stalemate as a loss. Every illegal tap shows an educational hint toast.</p>
+            </article>
+
+            <article class="doc-card" id="rules-go">
+              <h2 data-i18n="help.go.h">3. Go / Weiqi / Baduk (9×9, 13×13, 19×19)</h2>
+              <p data-i18n="help.go.p">Alternate placing Black and White stones on intersections. Connected strings share liberties; 1-liberty groups shiver in Atari! Suicide and immediate board repetition (Ko / Superko) are forbidden. Two consecutive Passes (floating Pass pill) end the game with Chinese Area Scoring (stones + surrounded territory, White +7.5 komi).</p>
+            </article>
+
+            <article class="doc-card" id="rules-jungle">
+              <h2 data-i18n="help.jungle.h">4. Animal Chess / Dou Shou Qi (9×7)</h2>
+              <p data-i18n="help.jungle.p">Rank hierarchy: Elephant (8) &gt; Lion (7) &gt; Tiger (6) &gt; Leopard (5) &gt; Wolf (4) &gt; Dog (3) &gt; Cat (2) &gt; Rat (1), and Rat (1) defeats Elephant (8) on land. Only the Rat swims in rivers; Lions and Tigers leap across water unless a Rat blocks the lane; enemy Traps drop invaders to rank 0. Blind Box mode shuffles all 16 pieces into hidden mystery boxes.</p>
             </article>
 
             <article class="doc-card" id="controls">
-              <h2 data-i18n="help.controls.h">2. Controls Across Apple Platforms</h2>
+              <h2 data-i18n="help.controls.h">5. Controls Across Apple Platforms</h2>
               <div style="overflow-x:auto;">
                 <table class="controls-table">
                   <thead>
                     <tr>
                       <th data-i18n="help.controls.th1">Platform</th>
-                      <th data-i18n="help.controls.th2">Move Pieces</th>
-                      <th data-i18n="help.controls.th3">Camera &amp; Shortcuts</th>
+                      <th data-i18n="help.controls.th2">Move &amp; Play</th>
+                      <th data-i18n="help.controls.th3">Parlor Shortcuts</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
                       <td>📱 iPhone &amp; iPad</td>
-                      <td data-i18n="help.controls.ios.m">Drag any friendly animal directly to a target tile (with 3D dotted path), or tap piece then tap tile. Tap selected piece again to taunt.</td>
-                      <td data-i18n="help.controls.ios.c">Drag empty space to orbit, pinch with 2 fingers to zoom, 2-finger pan, or tap the floating Reset View pill. Toggle 2× Speed, Cartoon Expressions, and 2P Auto-Flip in Settings.</td>
+                      <td data-i18n="help.controls.ios.m">Drag or tap any piece/intersection. In Go, tap the floating Pass pill to pass.</td>
+                      <td data-i18n="help.controls.ios.c">2×2 Grid button opens Parlor Hall; Style icon toggles Figurines ↔ Classic; 2-finger pinch/orbit camera.</td>
                     </tr>
                     <tr>
                       <td>💻 Mac</td>
-                      <td data-i18n="help.controls.mac.m">Left-drag any friendly piece to move, or left-click piece then tile.</td>
-                      <td data-i18n="help.controls.mac.c">Drag empty tile / Right-drag to orbit, Shift+drag to pan, scroll/pinch to zoom. Shortcuts: ⌘Z Undo, ⌘N New Game, ⌘L LAN, ⌘, Settings, R Reset, F Flip, Esc Close.</td>
+                      <td data-i18n="help.controls.mac.m">Left-drag or click pieces; hover Ghost Stone preview on Go boards.</td>
+                      <td data-i18n="help.controls.mac.c">⌘K Parlor Hall, ⌘Y Figurine/Classic toggle, ⌘Z Undo, ⌘N New Game, ⌘L LAN, ⌘, Settings, R Reset, F Flip.</td>
                     </tr>
                     <tr>
                       <td>📺 Apple TV</td>
-                      <td data-i18n="help.controls.tv.m">Swipe Siri Remote or use Gamepad D-pad to move the golden cursor; press Select to pick up or move.</td>
-                      <td data-i18n="help.controls.tv.c">Press Play/Pause for Settings, Rules &amp; LAN Lobby. Press Menu to deselect or close overlays. Gamepad right-stick orbits camera.</td>
+                      <td data-i18n="help.controls.tv.m">Swipe Siri Remote / Gamepad D-pad to move cursor; Select to pick up or place.</td>
+                      <td data-i18n="help.controls.tv.c">Play/Pause opens Settings, Parlor Hall, Go size cycle &amp; Pass, Style toggle, and LAN Lobby.</td>
                     </tr>
                     <tr>
                       <td>🥽 Vision Pro</td>
-                      <td data-i18n="help.controls.vision.m">Look and pinch-drag any friendly animal to a highlighted square, or pinch-tap to select and move.</td>
-                      <td data-i18n="help.controls.vision.c">Pinch-drag empty space to rotate the board, resize your spatial window freely, and open Settings via the top floating capsule.</td>
+                      <td data-i18n="help.controls.vision.m">Look-and-pinch with HoverEffect aiming on every intersection including 19×19 Go.</td>
+                      <td data-i18n="help.controls.vision.c">Front glass capsule opens Parlor Hall, Style switch, Undo, Settings, and SharePlay with Spatial Personas.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -189,32 +153,15 @@
             </article>
 
             <article class="doc-card" id="lan">
-              <h2 data-i18n="help.lan.h">3. Cross-Platform LAN Multiplayer Guide</h2>
-              <p data-i18n="help.lan.p1">Jungle Gambit uses Apple MultipeerConnectivity to play directly over your home Wi-Fi or peer-to-peer connection — no internet server or login needed.</p>
-              <ul>
-                <li data-i18n="help.lan.li1">Connect both Apple devices (any mix of iPhone, iPad, Mac, Apple TV, or Vision Pro) to the same Wi-Fi network.</li>
-                <li data-i18n="help.lan.li2">Open Settings (⚙) → tap LAN → tap Host Room on Device A (Host plays Blue and moves first).</li>
-                <li data-i18n="help.lan.li3">On Device B, open Settings → LAN — Device A will appear under Nearby Rooms within 1–3 seconds. Tap Join (Guest automatically plays Red with a flipped board!).</li>
-              </ul>
+              <h2 data-i18n="help.lan.h">6. SharePlay &amp; Cross-Device LAN</h2>
+              <p data-i18n="help.lan.p">Connect devices to the same Wi-Fi and open Multiplayer → Host Room / Join for peer-to-peer LAN, or start FaceTime SharePlay to play remotely with live spectators. One host with the Pass unlocks room creation for Chess, Xiangqi, and Go — friends and family join free!</p>
             </article>
 
-            <article class="doc-card" id="troubleshoot">
-              <h2 data-i18n="help.trouble.h">4. Troubleshooting LAN Discovery</h2>
-              <ul>
-                <li data-i18n="help.trouble.li1">Allow Local Network Permission: On first launch of LAN mode, tap Allow when iOS/macOS/visionOS asks for Local Network access. If denied earlier, enable it in System Settings → Privacy &amp; Security → Local Network → Jungle Gambit.</li>
-                <li data-i18n="help.trouble.li2">Wi-Fi Client Isolation: Public/hotel Wi-Fi networks sometimes block device-to-device Bonjour discovery. Switch to a home Wi-Fi network or personal hotspot.</li>
-                <li data-i18n="help.trouble.li3">Keep both devices on the latest Jungle Gambit build so all move packets stay cleanly synchronized.</li>
-              </ul>
-            </article>
-
-            <article class="doc-card" id="contact">
-              <h2 data-i18n="help.contact.h">5. Need More Help?</h2>
-              <p data-i18n="help.contact.p">Found a bug or have a suggestion to make Jungle Gambit even cuter? Email us anytime at cameoshell09@gmail.com or open an issue on GitHub.</p>
+            <article class="doc-card" id="restore">
+              <h2 data-i18n="help.restore.h">7. Restore Purchases &amp; Contact</h2>
+              <p data-i18n="help.restore.p">Reinstalling or switching Apple devices? Open Parlor Hall → All-Access Pass → Restore Purchases (Family Sharing is included). Need help? Email cameoshell09@gmail.com or open a GitHub issue.</p>
               <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
-                <a class="btn-primary" href="mailto:cameoshell09@gmail.com" style="height:44px; padding:0 20px; font-size:14.5px;">
-                  <span aria-hidden="true">✉️</span>
-                  <span>cameoshell09@gmail.com</span>
-                </a>
+                <a class="btn-primary" href="mailto:cameoshell09@gmail.com" style="height:44px; padding:0 20px; font-size:14.5px;">✉️ cameoshell09@gmail.com</a>
                 <a class="btn-secondary" href="https://github.com/qq345386817/jungle-gambit/issues" target="_blank" rel="noopener" style="height:44px; padding:0 20px; font-size:14.5px;" data-i18n="help.contact.btn">Open GitHub Issues</a>
               </div>
             </article>
@@ -226,31 +173,23 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <button type="button" class="footer-top-pill" data-scroll-top>
-        <span>↑</span>
-        <span data-i18n="footer.top">Back to top</span>
-      </button>
-
+      <button type="button" class="footer-top-pill" data-scroll-top><span>↑</span><span data-i18n="footer.top">Back to top</span></button>
       <div class="footer-links">
-        <a href="index.html" data-i18n="nav.features">Features</a>
+        <a href="index.html#games" data-i18n="nav.games">Games</a>
+        <a href="index.html#features" data-i18n="nav.features">Features</a>
         <a href="help.html" data-i18n="nav.help">Help</a>
         <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
         <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>
         <a href="https://github.com/qq345386817/jungle-gambit" target="_blank" rel="noopener">GitHub</a>
       </div>
-
       <div class="footer-langs" id="footer-langs" aria-label="Language Switcher"></div>
-
-      <a class="footer-pledge" href="privacy.html" data-i18n="footer.pledge">No ads. No tracking. 100% free forever.</a>
-      <p class="footer-copy" data-i18n="footer.copy">© 2026 Jungle Gambit · Crafted independently for Apple platforms.</p>
+      <a class="footer-pledge" href="privacy.html" data-i18n="footer.pledge">Zero ads. Zero tracking. One fair optional buyout.</a>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 Gambit Parlor (formerly Jungle Gambit) · Crafted independently for Apple platforms.</p>
     </div>
   </footer>
 
   <button type="button" class="scroll-top-ring" id="scroll-top-ring" data-scroll-top aria-label="Back to top">
-    <svg viewBox="0 0 46 46" aria-hidden="true">
-      <circle class="track" cx="23" cy="23" r="20"></circle>
-      <circle class="prog" cx="23" cy="23" r="20"></circle>
-    </svg>
+    <svg viewBox="0 0 46 46" aria-hidden="true"><circle class="track" cx="23" cy="23" r="20"></circle><circle class="prog" cx="23" cy="23" r="20"></circle></svg>
     <span aria-hidden="true">↑</span>
   </button>
 
