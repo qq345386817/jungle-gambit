@@ -24,7 +24,8 @@
     "meta.help.title": "Help Center, Rules & Multiplayer — Gambit Parlor",
     "meta.help.desc": "Rules for Chess, Xiangqi, Go, and Animal Chess, platform shortcuts (⌘K / ⌘Y), SharePlay & LAN guide, and Restore Purchases.",
     "meta.privacy.title": "Privacy Policy — Gambit Parlor (formerly Jungle Gambit)",
-    "meta.privacy.desc": "Gambit Parlor collects zero personal data, runs zero ads, uses Apple StoreKit 2 for its optional Pass, and keeps LAN strictly local.",
+    "meta.privacy.desc": "Gambit Parlor collects zero personal data, runs zero ads, includes zero in-app purchases, and keeps LAN strictly local.",
+
     "nav.features": "Features",
     "nav.platforms": "Platforms",
     "nav.animals": "Animals",
@@ -38,7 +39,8 @@
     "hero.sub": "Gambit Parlor brings Chess (8×8 FIDE), Xiangqi (10×9), Go (9/13/19), and Animal Chess (9×7) under one ad-free roof. Toggle live between animated 3D figurines and classic wooden pieces, play offline AI, or invite friends via SharePlay & LAN.",
     "hero.cta.primary": "Download on App Store",
     "hero.cta.secondary": "Explore 4 Games",
-    "hero.trust.free": "Zero Ads · Zero Subscriptions",
+    "hero.trust.free": "100% Free · Zero Ads · Zero IAP",
+
     "hero.trust.privacy": "Zero Tracking · Family Safe",
     "hero.trust.lang": "8 Languages · Light & Dark",
     "hero.badge": "Chess · Xiangqi · Go · Animal Chess",
@@ -96,6 +98,14 @@
     "platforms.vision.b1": "Centered 420pt floating capsule HUD with zero visual clutter",
     "platforms.vision.b2": "Pinch-drag animals across tiles or inspect models up close",
     "platforms.vision.b3": "3D layered visionOS App Icon and seamless LAN cross-play with iPhone & Mac",
+    "hero.cta.android": "Download Android APK",
+    "hero.cta.android_meta": "Android 8.0+ · ARM64 Signed APK (v2.0.0 · 53 MB) · 100% Free",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "3D Tabletop for Android Phones & Tablets",
+    "platforms.android.desc": "Native OpenGL ES 3.0 3D board powered by Godot 4.8 — all 4 games, 15 cutscenes, 3 AI tiers, and LAN multiplayer unlocked free.",
+    "platforms.android.b1": "Touch-drag pieces smoothly without colliding with 3D orbit or pinch-zoom",
+    "platforms.android.b2": "Signed ARM64 APK (Android 8.0+) with zero ads, zero tracking, and zero IAP",
+    "platforms.android.b3": "Automatic Light & Dark studio theme plus 8-language support",
     "animals.eyebrow": "8-Animal Roster",
     "animals.title": "Meet the adorable jungle squad.",
     "animals.sub": "Tap any animal to inspect its rank, movement style, and play its synthesized voice right here.",
@@ -119,19 +129,24 @@
     "animal.1.desc": "Rank 1 · Tiny giant-slayer! The ONLY animal that can dive into rivers, swim with ripples, and defeat the mighty Elephant on land.",
     "faq.eyebrow": "Quick Answers",
     "faq.title": "Frequently asked questions",
-    "faq.q1": "What is free vs. included in the optional Parlor All-Access Pass?",
-    "faq.a1": "Animal Chess is 100% free forever — including Master AI, Blind Box, and hosting LAN/SharePlay. Chess, Xiangqi, and Go include Easy & Medium offline AI, Local 2-Player, all board sizes, Classic mode, and joining friend rooms for free. The optional one-time Parlor All-Access Pass ($4.99, no subscription, Family Sharing, universal across Apple) unlocks Master AI and hosting LAN/SharePlay rooms in Chess, Xiangqi, and Go.",
+    "faq.q1": "Is Gambit Parlor completely free right now?",
+
+    "faq.a1": "Yes! All 4 classic games (Chess, Xiangqi, Go, and Animal Chess), all 3 offline AI tiers including Master AI, 3D cinematic cutscenes, Figurine/Classic switching, Local 2-Player, and hosting or joining LAN & SharePlay rooms are currently 100% free with zero ads, zero subscriptions, and zero in-app purchases.",
+
     "faq.q2": "What happened to Jungle Gambit?",
     "faq.a2": "Jungle Gambit grew into Gambit Parlor (活棋馆) in v2.0! Existing players keep 100% of Animal Chess free forever — now joined by Chess, Xiangqi, and Go in the exact same ad-free native Apple app.",
-    "faq.q3": "Can friends join my LAN or SharePlay match without buying the Pass?",
-    "faq.a3": "Yes! Only the Host needs the Pass to create a Chess, Xiangqi, or Go room. Guests and live spectators join free on iPhone, iPad, Mac, Apple TV, or Apple Vision Pro.",
+    "faq.q3": "Can friends join my LAN or SharePlay match for free?",
+
+    "faq.a3": "Yes! Hosting and joining LAN or SharePlay rooms across Chess, Xiangqi, Go, and Animal Chess is completely free on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro.",
+
     "faq.q4": "Can I switch between 3D Figurines and Classic wooden pieces?",
     "faq.a4": "Yes — tap the style toggle anytime (or press ⌘Y on Mac) to swap live between animated 3D tabletop figurines and classic Staunton woodmen, carved Xiangqi discs, or Yunzi Go stones.",
     "cta.title": "Ready to step inside Gambit Parlor?",
     "cta.sub": "Four timeless 3D board games on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro. Zero ads, zero tracking.",
     "cta.help": "Open Help Center",
     "footer.top": "Back to top",
-    "footer.pledge": "Zero ads. Zero tracking. One fair optional buyout.",
+    "footer.pledge": "Zero ads. Zero tracking. Free & all features unlocked.",
+
     "footer.copy": "© 2026 Gambit Parlor (formerly Jungle Gambit) · Crafted independently for Apple platforms.",
     "help.title": "Help Center & 4-Game Guide",
     "help.sub": "Rules for Chess, Xiangqi, Go, and Animal Chess — plus platform shortcuts, SharePlay/LAN multiplayer, and Pass restoration.",
@@ -179,14 +194,18 @@
     "priv.n1.p": "Zero analytics, zero crash-reporting trackers, zero advertising SDKs, and zero account sign-ups.",
     "priv.n2.t": "Local-Only LAN & SharePlay",
     "priv.n2.p": "LAN matches run peer-to-peer over your local Wi-Fi, and SharePlay runs directly through Apple FaceTime — zero external game servers.",
-    "priv.n3.t": "Apple StoreKit 2 Only",
-    "priv.n3.p": "The optional one-time Parlor All-Access Pass is processed strictly by Apple's App Store. We never receive payment details.",
+    "priv.n3.t": "Zero In-App Purchases",
+
+    "priv.n3.p": "All 4 games and features are currently open for free with zero paywalls, zero subscriptions, and zero billing data.",
+
     "priv.s1.h": "1. Zero Personal Data Collection",
     "priv.s1.p": "Gambit Parlor runs 100% locally on your iPhone, iPad, Mac, Apple TV, or Apple Vision Pro. We do not collect your name, email address, location, device identifiers, gameplay history, or diagnostics.",
     "priv.s2.h": "2. Local Network (Bonjour) & SharePlay",
     "priv.s2.p": "LAN uses Apple MultipeerConnectivity (_junglegambit._tcp / _junglegambit._udp) solely on your local network. Remote SharePlay uses Apple GroupActivities inside FaceTime/Messages. Zero backend servers.",
-    "priv.s3.h": "3. Optional One-Time Purchase (StoreKit 2)",
-    "priv.s3.p": "Payment, Family Sharing, and receipt verification for com.luopeike.junglegambit.parlor_pass are handled exclusively by Apple via StoreKit 2 on your device.",
+    "priv.s3.h": "3. Zero In-App Purchases & Ads",
+
+    "priv.s3.p": "All 4 games, Master AI, 3D cutscenes, and LAN/SharePlay room hosting are currently unlocked for free with zero ads, zero subscriptions, and zero in-app purchases. We never collect or store billing information, Apple IDs, or personal identifiers.",
+
     "priv.s4.h": "4. Children's & Family Privacy",
     "priv.s4.p": "With zero data collection, zero ads, and no public chat or stranger matchmaking, Gambit Parlor is designed to be safe for children and families under COPPA and GDPR-K.",
     "priv.s5.h": "5. Website Privacy & Contact",
@@ -213,8 +232,10 @@
     "games.sub": "Tap any game below to explore its rules, figurine vs. classic styles, signature animations, and preview its procedural foley.",
     "games.rulesLink": "View Full Rules",
     "games.playFoley": "Preview Sound",
-    "game.tier.free": "100% Free Forever",
-    "game.tier.pass": "Easy/Med & 2P Free · Pass Unlocks Master/Host",
+    "game.tier.free": "100% Free · All Features Open",
+
+    "game.tier.pass": "100% Free · All Features Open",
+
     "game.chess.title": "Chess",
     "game.chess.desc": "Full FIDE rules with castling, en passant, 4-choice pawn promotion, checkmate, stalemate, 3-fold repetition, and 50-move draw.",
     "game.chess.style": "Chibi Heroes ↔ Staunton Wood",
@@ -242,20 +263,34 @@
     "bento.privacy.title": "Zero Ads. Zero Tracking.",
     "bento.privacy.body": "No subscriptions, no pop-ups, no analytics SDKs, no account sign-ups. Built for quiet focus and joyful family game nights.",
     "pricing.eyebrow": "Honest Pricing",
-    "pricing.title": "Free to play. One fair buyout if you want it all.",
-    "pricing.sub": "No subscriptions, no energy timers, no ads — ever.",
-    "pricing.free.tag": "Free Forever · $0",
-    "pricing.free.title": "Starter & Animal Chess",
-    "pricing.free.li1": "100% of Animal Chess (Classic, Blind Box, Master AI & LAN/SharePlay hosting)",
-    "pricing.free.li2": "Chess, Xiangqi & Go (9/13/19) with Easy & Medium offline AI",
-    "pricing.free.li3": "Local 2-Player pass-and-play & Figurine ↔ Classic piece toggle",
-    "pricing.free.li4": "Join any friend's LAN or SharePlay room across all 4 games",
-    "pricing.pass.tag": "One-Time Buyout · $4.99",
-    "pricing.pass.title": "Parlor All-Access Pass",
-    "pricing.pass.li1": "Unlock Master AI in Chess, Xiangqi & Go (9×9, 13×13, 19×19)",
-    "pricing.pass.li2": "Host LAN & SharePlay rooms in all 4 games (friends join free!)",
+    "pricing.title": "100% Free. Every feature unlocked.",
+
+    "pricing.sub": "No subscriptions, no in-app purchases, no ads — ever.",
+
+    "pricing.free.tag": "Free · $0",
+
+    "pricing.free.title": "All 4 Classic 3D Games",
+
+    "pricing.free.li1": "Chess (8×8), Xiangqi (10×9), Go (9/13/19) & Animal Chess (Classic & Blind Box)",
+
+    "pricing.free.li2": "All 3 offline AI tiers including Master AI across every game",
+
+    "pricing.free.li3": "Live 3D Figurine ↔ Classic piece toggle & 15 cinematic cutscenes",
+
+    "pricing.free.li4": "Local 2-Player, plus hosting & joining LAN / SharePlay rooms free",
+
+    "pricing.pass.tag": "Zero Ads · Zero IAP",
+
+    "pricing.pass.title": "Family-First & Private",
+
+    "pricing.pass.li1": "Zero ads, zero tracking SDKs, zero accounts required",
+
+    "pricing.pass.li2": "No subscriptions, no paywalls, no energy timers",
+
     "pricing.pass.li3": "Universal across iPhone, iPad, Mac, Apple TV & Apple Vision Pro",
-    "pricing.pass.li4": "Family Sharing enabled · Zero subscriptions · Zero ads",
+
+    "pricing.pass.li4": "Adaptive Light & Dark Mode in 8 languages",
+
     "help.toc.chess": "Chess Rules",
     "help.toc.xiangqi": "Xiangqi Rules",
     "help.toc.go": "Go Rules",
@@ -269,9 +304,12 @@
     "help.go.p": "Alternate placing Black and White stones on intersections. 1-liberty groups shiver in Atari! Suicide and Ko/Superko repetition are forbidden. Two consecutive Passes end the match with Chinese Area Scoring (White +7.5 komi).",
     "help.jungle.h": "4. Animal Chess / Dou Shou Qi (9×7)",
     "help.jungle.p": "Elephant (8) > Lion (7) > Tiger (6) > Leopard (5) > Wolf (4) > Dog (3) > Cat (2) > Rat (1), and Rat (1) defeats Elephant (8) on land. Lions & Tigers leap rivers; Traps lower invaders to rank 0. Blind Box mode shuffles all 16 animals.",
-    "help.lan.p": "Connect devices to the same Wi-Fi and open Multiplayer → Host Room / Join for peer-to-peer LAN, or start FaceTime SharePlay to play remotely with live spectators. One host with the Pass unlocks room creation for Chess, Xiangqi, and Go — friends and family join free!",
-    "help.restore.h": "7. Restore Purchases & Contact",
-    "help.restore.p": "Reinstalling or switching Apple devices? Open Parlor Hall → All-Access Pass → Restore Purchases (Family Sharing is included). Need help? Email cameoshell09@gmail.com or open a GitHub issue."
+    "help.lan.p": "Connect devices to the same Wi-Fi and open Multiplayer → Host Room / Join for peer-to-peer LAN, or start FaceTime SharePlay to play remotely with live spectators. Hosting and joining are completely free across Chess, Xiangqi, Go, and Animal Chess!",
+
+    "help.restore.h": "7. Cutscenes, Visual Modes & Contact",
+
+    "help.restore.p": "Toggle 3D cinematic cutscenes, Figurine ↔ Classic wooden pieces, or Sound Effects anytime in Settings. All features are currently open for free with zero in-app purchases. Need help? Email cameoshell09@gmail.com or open a GitHub issue."
+
   },
   "zh-Hans": {
     "meta.home.title": "活棋馆 Gambit Parlor：3D 国际象棋、中国象棋、围棋与斗兽棋",
@@ -279,7 +317,8 @@
     "meta.help.title": "帮助中心、四大棋种规则与联机指南 — 活棋馆 Gambit Parlor",
     "meta.help.desc": "国际象棋、中国象棋、围棋与斗兽棋完整规则、四端快捷键（⌘K / ⌘Y）、SharePlay/LAN 联机与恢复购买指南。",
     "meta.privacy.title": "隐私政策 — 活棋馆 Gambit Parlor（原 Jungle Gambit）",
-    "meta.privacy.desc": "活棋馆不收集任何个人数据，零广告零追踪，可选通行证由 Apple StoreKit 2 处理，局域网严格本地直连。",
+    "meta.privacy.desc": "活棋馆不收集任何个人数据，零广告零追踪无内购，全部功能免费开放，局域网严格本地直连。",
+
     "nav.features": "核心特色",
     "nav.platforms": "全平台",
     "nav.animals": "萌兽图鉴",
@@ -293,7 +332,8 @@
     "hero.sub": "《活棋馆》将国际象棋（8×8）、中国象棋（10×9）、围棋（9/13/19 路）与斗兽棋（9×7）融于一馆。局内随时切换萌系 3D 手办与经典木棋/云子，支持离线 AI 与 SharePlay / 局域网联机，零广告零追踪。",
     "hero.cta.primary": "前往 App Store 下载",
     "hero.cta.secondary": "浏览四大棋种",
-    "hero.trust.free": "纯净无广告 · 无订阅",
+    "hero.trust.free": "全功能免费 · 零广告 · 无内购",
+
     "hero.trust.privacy": "零追踪 · 亲子安心",
     "hero.trust.lang": "8 种语言 · 浅深色自适应",
     "hero.badge": "国际象棋 · 中国象棋 · 围棋 · 斗兽棋",
@@ -351,6 +391,14 @@
     "platforms.vision.b1": "居中 420pt 悬浮状态胶囊，画面纯粹无遮挡",
     "platforms.vision.b2": "眼手协同捏合拖拽走子，近距离欣赏萌兽微表情与动画",
     "platforms.vision.b3": "3D 分层 visionOS 图标，并可与 iPhone / Mac 局域网跨端联机",
+    "hero.cta.android": "下载 Android 安装包 (APK)",
+    "hero.cta.android_meta": "Android 8.0+ · ARM64 官方签名包（v2.0.0 · 53 MB）· 免费开放全部功能",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Android 手机与平板 3D 活棋馆",
+    "platforms.android.desc": "基于 Godot 4.8 原生 OpenGL ES 3.0 打造：四大棋类、15 段过场视频、3 档离线 AI 与局域网联机全免费开放。",
+    "platforms.android.b1": "触控拖拽走子与单指旋转/双指缩放互不冲突，支持实时双外观切换",
+    "platforms.android.b2": "官方签名 ARM64 APK（Android 8.0+），零广告、零追踪、零内购",
+    "platforms.android.b3": "自动跟随系统浅色/深色模式，原生支持 8 国语言",
     "animals.eyebrow": "8 大萌兽图鉴",
     "animals.title": "认识这支可爱的森林小队。",
     "animals.sub": "点击任意小动物查看战力等级、独特规则，还能直接试听它们的趣味配音。",
@@ -374,19 +422,24 @@
     "animal.1.desc": "战力 1 · 唯一能跳水游泳并泛起水花涟漪的动物！在陆地上还能以小博大一举吃掉大象。",
     "faq.eyebrow": "常见问题",
     "faq.title": "你可能想了解的细节",
-    "faq.q1": "哪些功能免费？可选全能通行证解锁什么？",
-    "faq.a1": "斗兽棋全功能永久免费（含大师 AI、盲棋与联机建房）；国际象棋、中国象棋与围棋的新手/进阶 AI、本地双人、全部棋盘尺寸及加入好友房间也全部免费。可选一次买断「全能通行证」（无订阅、支持家人共享）解锁三款新棋种大师 AI 与建房权限。",
+    "faq.q1": "现在所有功能都是免费开放的吗？",
+
+    "faq.a1": "是的！国际象棋、中国象棋、围棋与斗兽棋全部四款棋类，包括大师级 AI、15 段 3D 过场动画、手办/经典木棋切换、本地双人以及创建和加入局域网/SharePlay 房间，目前全部免费开放，零广告、无订阅、无内购。",
+
     "faq.q2": "原来的 Jungle Gambit 去哪了？",
     "faq.a2": "原 Jungle Gambit 斗兽棋在 v2.0 升级为多棋种合集《活棋馆》（Gambit Parlor）！老玩家继续永久免费畅玩全部斗兽棋内容，并新增国际象棋、中国象棋与围棋。",
-    "faq.q3": "好友没买通行证，能加入我的局域网或 SharePlay 吗？",
-    "faq.a3": "完全可以！只有房主创建国际象棋、中国象棋或围棋房间时需要通行证，所有受邀好友与观战观众均永久免费加入！",
+    "faq.q3": "好友可以免费加入或创建局域网 / SharePlay 房间吗？",
+
+    "faq.a3": "完全可以！全部四款棋种在 iPhone、iPad、Mac、Apple TV 与 Vision Pro 上均可免费创建与加入房间，支持实时观战。",
+
     "faq.q4": "可以在 3D 手办与经典木棋之间切换吗？",
     "faq.a4": "可以！局内点击样式按钮（Mac 快捷键 ⌘Y），即可在 3D 手办与经典 Staunton 木棋 / 木雕圆饼 / 云子之间无损实时切换。",
     "cta.title": "准备好走进活棋馆了吗？",
     "cta.sub": "Apple 五端原生体验四大 3D 经典棋类，纯净无广告、零追踪。",
     "cta.help": "浏览帮助中心",
     "footer.top": "返回顶部",
-    "footer.pledge": "零广告 · 零追踪 · 可选一次买断。",
+    "footer.pledge": "零广告 · 零追踪 · 全功能免费开放。",
+
     "footer.copy": "© 2026 活棋馆 Gambit Parlor（原 Jungle Gambit）· 为 Apple 生态独立打造。",
     "help.title": "帮助中心与四大棋种指南",
     "help.sub": "国际象棋、中国象棋、围棋与斗兽棋规则、快捷键、联机与恢复购买说明。",
@@ -434,14 +487,18 @@
     "priv.n1.p": "零统计 SDK、零广告追踪、无需注册账号。",
     "priv.n2.t": "本地局域网与 SharePlay",
     "priv.n2.p": "局域网仅在本地 Wi-Fi 直连，SharePlay 通过 Apple FaceTime 传输，无外部游戏服务器。",
-    "priv.n3.t": "仅由 Apple StoreKit 2 处理",
-    "priv.n3.p": "可选买断通行证的支付与验证全部由 Apple App Store 完成，我们无法访问任何支付信息。",
+    "priv.n3.t": "无内购无广告",
+
+    "priv.n3.p": "当前全部四款棋类与所有功能均免费开放，无付费墙、无订阅、不接触任何账单信息。",
+
     "priv.s1.h": "1. 不收集任何个人数据",
     "priv.s1.p": "《活棋馆》在 Apple 设备本地完整运行，不收集姓名、邮箱、定位、设备标识符、对局记录或诊断信息。",
     "priv.s2.h": "2. 局域网权限（Bonjour）与 SharePlay",
     "priv.s2.p": "局域网仅使用 Apple MultipeerConnectivity（_junglegambit._tcp / _junglegambit._udp）发现附近设备；SharePlay 使用 Apple GroupActivities。",
-    "priv.s3.h": "3. 可选一次买断内购（StoreKit 2）",
-    "priv.s3.p": "com.luopeike.junglegambit.parlor_pass 的支付、家人共享与收据校验完全由 Apple StoreKit 2 在端侧完成，开发者不接触任何账单信息。",
+    "priv.s3.h": "3. 零内购与零广告",
+
+    "priv.s3.p": "当前全部四款棋类、大师级 AI、3D 过场动画及局域网/SharePlay 建房均免费开放，无广告、无订阅、无应用内购买，我们也不收集或存储任何账单信息与个人身份信息。",
+
     "priv.s4.h": "4. 儿童与家庭隐私保护",
     "priv.s4.p": "零数据收集、零广告、无陌生人聊天或匹配，严格符合 COPPA 与 GDPR-K 亲子安全规范。",
     "priv.s5.h": "5. 官网隐私与联系方式",
@@ -468,8 +525,10 @@
     "games.sub": "点击任意棋种，了解规则亮点、手办与经典双模式、招牌动画，并试听程序化拟音效果。",
     "games.rulesLink": "查看完整规则",
     "games.playFoley": "试听音效",
-    "game.tier.free": "全功能永久免费",
-    "game.tier.pass": "新手/进阶与双人免费 · 通行证解锁大师/建房",
+    "game.tier.free": "全功能免费开放",
+
+    "game.tier.pass": "全功能免费开放",
+
     "game.chess.title": "国际象棋",
     "game.chess.desc": "完整 FIDE 规则：王车易位、吃过路兵、兵升变四选一、将死/逼和/三次重复/50 回合判和。",
     "game.chess.style": "Q版英雄手办 ↔ 经典 Staunton 木棋",
@@ -497,20 +556,34 @@
     "bento.privacy.title": "零广告 · 零追踪",
     "bento.privacy.body": "无订阅、无弹窗、无第三方统计 SDK、无需注册账号，专注纯净对弈。",
     "pricing.eyebrow": "诚实定价",
-    "pricing.title": "免费畅玩，喜欢再一次买断。",
-    "pricing.sub": "永久无订阅、无体力限制、无广告。",
-    "pricing.free.tag": "永久免费 · ¥0",
-    "pricing.free.title": "基础畅玩 & 斗兽棋全集",
-    "pricing.free.li1": "斗兽棋全功能永久免费（经典、盲棋、大师 AI 与联机建房）",
-    "pricing.free.li2": "国际象棋、中国象棋与围棋（9/13/19 路）新手与进阶离线 AI",
-    "pricing.free.li3": "本地双人同屏与「手办 ↔ 经典木棋」实时切换",
-    "pricing.free.li4": "全部四款棋种均可免费加入好友的 LAN 或 SharePlay 房间",
-    "pricing.pass.tag": "一次买断 · $4.99",
-    "pricing.pass.title": "活棋馆全能通行证",
-    "pricing.pass.li1": "解锁国际象棋、中国象棋与围棋（9/13/19 路）大师级 AI",
-    "pricing.pass.li2": "在全部四款棋种创建局域网与 SharePlay 房间（好友免费加入！）",
-    "pricing.pass.li3": "Apple iPhone、iPad、Mac、Apple TV 与 Vision Pro 五端通用",
-    "pricing.pass.li4": "支持家人共享 · 无订阅 · 无广告",
+    "pricing.title": "全部功能免费开放，纯净无广告。",
+
+    "pricing.sub": "无订阅、无内购、无体力限制、零广告。",
+
+    "pricing.free.tag": "免费 · ¥0",
+
+    "pricing.free.title": "四大经典 3D 棋类全解锁",
+
+    "pricing.free.li1": "国际象棋、中国象棋、围棋（9/13/19 路）与斗兽棋（经典/盲棋）",
+
+    "pricing.free.li2": "全棋种开放新手 / 进阶 / 大师三档纯离线 AI",
+
+    "pricing.free.li3": "「手办 ↔ 经典木棋」实时切换与 15 段 3D 剧情过场",
+
+    "pricing.free.li4": "本地双人同屏、免费创建及加入局域网 / SharePlay 房间",
+
+    "pricing.pass.tag": "零广告 · 无内购",
+
+    "pricing.pass.title": "家庭友好 · 隐私优先",
+
+    "pricing.pass.li1": "零广告、零追踪 SDK、无需注册登录账号",
+
+    "pricing.pass.li2": "无订阅、无付费墙、无体力等待",
+
+    "pricing.pass.li3": "Apple 五端通用（iPhone / iPad / Mac / TV / Vision）",
+
+    "pricing.pass.li4": "8 种语言本地化与浅深色外观自适应",
+
     "help.toc.chess": "国际象棋规则",
     "help.toc.xiangqi": "中国象棋规则",
     "help.toc.go": "围棋规则",
@@ -524,9 +597,12 @@
     "help.go.p": "黑白轮流落子；仅剩一气（打吃）的棋子会颤抖提醒；禁止自杀与打劫/全局同形。双方连续虚手即终局，按中国数子法（白贴 7.5 目）自动结算。",
     "help.jungle.h": "4. 斗兽棋（9×7 经典与盲棋）",
     "help.jungle.p": "象>狮>虎>豹>狼>狗>猫>鼠，鼠在陆地可吃象；仅鼠可入河，狮虎可跃河，敌方陷阱令战力归零。盲棋模式随机隐藏全部 16 子。",
-    "help.lan.p": "同 Wi-Fi 下打开「联机大厅」即可跨端直连，或通过 FaceTime 发起 SharePlay 远程对弈与实时观战。仅房主需通行证，好友永远免费加入！",
-    "help.restore.h": "7. 恢复购买与联系支持",
-    "help.restore.p": "换机或重装后，打开「活棋馆 → 全能通行证 → 恢复购买」（支持家人共享）。联系邮箱：cameoshell09@gmail.com。"
+    "help.lan.p": "同 Wi-Fi 下打开「联机大厅」即可免费跨端建房或加入，也可通过 FaceTime 发起 SharePlay 远程对弈与实时观战！",
+
+    "help.restore.h": "7. 过场动画、外观设置与联系我们",
+
+    "help.restore.p": "可在「设置」中随时开关 3D 过场动画、手办/经典木棋与音效。当前全部功能免费开放，无任何内购。联系邮箱：cameoshell09@gmail.com。"
+
   },
   "zh-Hant": {
     "meta.home.title": "活棋館 Gambit Parlor：3D 西洋棋、中國象棋、圍棋與鬥獸棋",
@@ -534,7 +610,8 @@
     "meta.help.title": "幫助中心、四大棋種規則與連線指南 — 活棋館 Gambit Parlor",
     "meta.help.desc": "西洋棋、中國象棋、圍棋與鬥獸棋完整規則、四端快速鍵（⌘K / ⌘Y）、SharePlay/LAN 連線與回復購買指南。",
     "meta.privacy.title": "隱私權政策 — 活棋館 Gambit Parlor（原 Jungle Gambit）",
-    "meta.privacy.desc": "活棋館不收集任何個人資料，零廣告零追蹤，可選通行證由 Apple StoreKit 2 處理，區網嚴格本機直連。",
+    "meta.privacy.desc": "活棋館不收集任何個人資料，零廣告零追蹤無內購，全部功能免費開放，區網嚴格本機直連。",
+
     "nav.features": "核心特色",
     "nav.platforms": "全平台",
     "nav.animals": "萌獸圖鑑",
@@ -548,7 +625,8 @@
     "hero.sub": "《活棋館》將西洋棋（8×8）、中國象棋（10×9）、圍棋（9/13/19 路）與鬥獸棋（9×7）融於一館。隨時切換萌系 3D 手辦與經典木棋/雲子，支援離線 AI 與 SharePlay / 區網連線，零廣告零追蹤。",
     "hero.cta.primary": "前往 App Store 下載",
     "hero.cta.secondary": "瀏覽四大棋種",
-    "hero.trust.free": "純淨無廣告 · 無訂閱",
+    "hero.trust.free": "全功能免費 · 零廣告 · 無內購",
+
     "hero.trust.privacy": "零追蹤 · 親子安心",
     "hero.trust.lang": "8 種語言 · 淺深色自適應",
     "hero.badge": "西洋棋 · 中國象棋 · 圍棋 · 鬥獸棋",
@@ -606,6 +684,14 @@
     "platforms.vision.b1": "置中 420pt 懸浮狀態膠囊，視野開闊零干擾",
     "platforms.vision.b2": "捏合拖曳動物走子，細細觀賞表情與步態動畫",
     "platforms.vision.b3": "3D 分層 visionOS 圖示，並支援與 iPhone / Mac 跨端區網對戰",
+    "hero.cta.android": "下載 Android 安裝包 (APK)",
+    "hero.cta.android_meta": "Android 8.0+ · ARM64 官方簽名包（v2.0.0 · 53 MB）· 免費開放全部功能",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Android 手機與平板 3D 活棋館",
+    "platforms.android.desc": "原生 OpenGL ES 3.0 3D 棋盤：四大棋類、15 段過場影片、3 檔離線 AI 與區域網路連線全免費開放。",
+    "platforms.android.b1": "觸控拖曳走子與 3D 旋轉縮放互不衝突，隨時切換 3D 手辦與經典木雕",
+    "platforms.android.b2": "官方簽名 ARM64 APK（Android 8.0+），零廣告、零追蹤、零內購",
+    "platforms.android.b3": "自動適應系統淺色與深色模式，支援 8 種語言",
     "animals.eyebrow": "8 大萌獸圖鑑",
     "animals.title": "認識可愛的叢林小隊。",
     "animals.sub": "點擊任意動物查看戰力等級與專屬規則，還能直接試聽配音。",
@@ -629,19 +715,24 @@
     "animal.1.desc": "戰力 1 · 唯一能跳水游泳的動物，還能在陸地上以小博大擊敗大象！",
     "faq.eyebrow": "常見問題",
     "faq.title": "你可能想知道的事",
-    "faq.q1": "哪些功能免費？可選全能通行證解鎖什麼？",
-    "faq.a1": "鬥獸棋全功能永久免費；西洋棋、中國象棋與圍棋的新手/進階 AI、本機雙人、全部棋盤尺寸及加入好友房間皆免費。可選一次買斷「全能通行證」解鎖大師 AI 與開房權限。",
+    "faq.q1": "現在所有功能都是免費開放的嗎？",
+
+    "faq.a1": "是的！西洋棋、中國象棋、圍棋與鬥獸棋全部四款棋類，含大師級 AI、15 段 3D 過場動畫、手辦/經典木棋切換、本機雙人及建立與加入區網/SharePlay 房間，目前全部免費開放，零廣告、無訂閱、無內購。",
+
     "faq.q2": "原來的 Jungle Gambit 去哪了？",
     "faq.a2": "原 Jungle Gambit 鬥獸棋在 v2.0 升級為《活棋館》！老玩家繼續永久免費暢玩鬥獸棋，並新增西洋棋、中國象棋與圍棋。",
-    "faq.q3": "好友沒買通行證，能加入我的區網或 SharePlay 嗎？",
-    "faq.a3": "完全可以！只有房主建立房間時需要通行證，受邀好友與觀戰觀眾皆永久免費加入！",
+    "faq.q3": "好友可以免費加入或建立區網 / SharePlay 房間嗎？",
+
+    "faq.a3": "完全可以！全部四款棋種在 Apple 各裝置上皆可免費建立與加入房間，支援即時觀戰。",
+
     "faq.q4": "可以在 3D 手辦與經典木棋之間切換嗎？",
     "faq.a4": "可以！局內點擊樣式按鈕（Mac 快速鍵 ⌘Y），即可在 3D 手辦與經典木棋 / 雲子之間即時切換。",
     "cta.title": "準備好走進活棋館了嗎？",
     "cta.sub": "Apple 五端原生體驗四大 3D 經典棋類，純淨無廣告、零追蹤。",
     "cta.help": "前往說明中心",
     "footer.top": "回到頂部",
-    "footer.pledge": "零廣告 · 零追蹤 · 可選一次買斷。",
+    "footer.pledge": "零廣告 · 零追蹤 · 全功能免費開放。",
+
     "footer.copy": "© 2026 活棋館 Gambit Parlor（原 Jungle Gambit）· 為 Apple 生態獨立打造。",
     "help.title": "幫助中心與四大棋種指南",
     "help.sub": "西洋棋、中國象棋、圍棋與鬥獸棋規則、快速鍵、連線與回復購買說明。",
@@ -689,14 +780,18 @@
     "priv.n1.p": "零統計 SDK、零廣告追蹤、無需註冊帳號。",
     "priv.n2.t": "本機區網與 SharePlay",
     "priv.n2.p": "區網僅在本機 Wi-Fi 直連，SharePlay 透過 Apple FaceTime 傳輸，無外部伺服器。",
-    "priv.n3.t": "僅由 Apple StoreKit 2 處理",
-    "priv.n3.p": "可選買斷通行證的支付與驗證全部由 Apple 完成，我們無法存取任何付款資訊。",
+    "priv.n3.t": "無內購無廣告",
+
+    "priv.n3.p": "目前全部四款棋類與所有功能皆免費開放，無付費牆、無訂閱、不接觸任何帳單資料。",
+
     "priv.s1.h": "1. 不收集任何個人資料",
     "priv.s1.p": "《活棋館》在 Apple 裝置本機完整運行，不收集姓名、信箱、定位、裝置識別碼或對局紀錄。",
     "priv.s2.h": "2. 區域網路權限與 SharePlay",
     "priv.s2.p": "區網僅使用 Apple MultipeerConnectivity 探索附近裝置；SharePlay 使用 Apple GroupActivities。",
-    "priv.s3.h": "3. 可選一次買斷內購（StoreKit 2）",
-    "priv.s3.p": "com.luopeike.junglegambit.parlor_pass 的支付、家人共享與收據驗證完全由 Apple StoreKit 2 完成。",
+    "priv.s3.h": "3. 零內購與零廣告",
+
+    "priv.s3.p": "目前全部四款棋類、大師級 AI、3D 過場動畫及區網/SharePlay 開房均免費開放，無廣告、無訂閱、無內購。",
+
     "priv.s4.h": "4. 兒童與家庭隱私保護",
     "priv.s4.p": "零資料收集、零廣告、無陌生人聊天或配對，符合 COPPA 與 GDPR-K 親子安全規範。",
     "priv.s5.h": "5. 官網隱私與聯絡方式",
@@ -723,8 +818,10 @@
     "games.sub": "點擊任意棋種，了解規則亮點、手辦與經典雙模式、招牌動畫，並試聽擬音效果。",
     "games.rulesLink": "查看完整規則",
     "games.playFoley": "試聽音效",
-    "game.tier.free": "全功能永久免費",
-    "game.tier.pass": "新手/進階與雙人免費 · 通行證解鎖大師/開房",
+    "game.tier.free": "全功能免費開放",
+
+    "game.tier.pass": "全功能免費開放",
+
     "game.chess.title": "西洋棋",
     "game.chess.desc": "完整 FIDE 規則：王車易位、吃過路兵、兵升變四選一、將死/逼和/三次重複/50 回合判和。",
     "game.chess.style": "Q版英雄手辦 ↔ 經典 Staunton 木棋",
@@ -752,20 +849,34 @@
     "bento.privacy.title": "零廣告 · 零追蹤",
     "bento.privacy.body": "無訂閱、無彈窗、無第三方統計 SDK、無需註冊帳號，專注純淨對弈。",
     "pricing.eyebrow": "誠實定價",
-    "pricing.title": "免費暢玩，喜歡再一次買斷。",
-    "pricing.sub": "永久無訂閱、無體力限制、無廣告。",
-    "pricing.free.tag": "永久免費 · $0",
-    "pricing.free.title": "基礎暢玩 & 鬥獸棋全集",
-    "pricing.free.li1": "鬥獸棋全功能永久免費（經典、盲棋、大師 AI 與連線開房）",
-    "pricing.free.li2": "西洋棋、中國象棋與圍棋（9/13/19 路）新手與進階離線 AI",
-    "pricing.free.li3": "本機雙人同屏與「手辦 ↔ 經典木棋」即時切換",
-    "pricing.free.li4": "全部四款棋種皆可免費加入好友的區網或 SharePlay 房間",
-    "pricing.pass.tag": "一次買斷 · $4.99",
-    "pricing.pass.title": "活棋館全能通行證",
-    "pricing.pass.li1": "解鎖西洋棋、中國象棋與圍棋（9/13/19 路）大師級 AI",
-    "pricing.pass.li2": "在全部四款棋種建立區網與 SharePlay 房間（好友免費加入！）",
-    "pricing.pass.li3": "Apple iPhone、iPad、Mac、Apple TV 與 Vision Pro 五端通用",
-    "pricing.pass.li4": "支援家人共享 · 無訂閱 · 無廣告",
+    "pricing.title": "全部功能免費開放，純淨無廣告。",
+
+    "pricing.sub": "無訂閱、無內購、無體力限制、零廣告。",
+
+    "pricing.free.tag": "免費 · $0",
+
+    "pricing.free.title": "四大經典 3D 棋類全解鎖",
+
+    "pricing.free.li1": "西洋棋、中國象棋、圍棋（9/13/19 路）與鬥獸棋（經典/盲棋）",
+
+    "pricing.free.li2": "全棋種開放新手 / 進階 / 大師三檔純離線 AI",
+
+    "pricing.free.li3": "「手辦 ↔ 經典木棋」即時切換與 15 段 3D 劇情過場",
+
+    "pricing.free.li4": "本機雙人同屏、免費建立及加入區網 / SharePlay 房間",
+
+    "pricing.pass.tag": "零廣告 · 無內購",
+
+    "pricing.pass.title": "家庭友善 · 隱私優先",
+
+    "pricing.pass.li1": "零廣告、零追蹤 SDK、無需註冊登入",
+
+    "pricing.pass.li2": "無訂閱、無付費牆、無體力等待",
+
+    "pricing.pass.li3": "Apple 五端通用（iPhone / iPad / Mac / TV / Vision）",
+
+    "pricing.pass.li4": "8 種語言在地化與淺深色外觀自適應",
+
     "help.toc.chess": "西洋棋規則",
     "help.toc.xiangqi": "中國象棋規則",
     "help.toc.go": "圍棋規則",
@@ -779,9 +890,12 @@
     "help.go.p": "黑白輪流落子；僅剩一氣（叫吃）的棋子會顫抖提醒；禁止自殺與打劫。雙方連續虛手終局，按中國數子法（白貼 7.5 目）結算。",
     "help.jungle.h": "4. 鬥獸棋（9×7 經典與盲棋）",
     "help.jungle.p": "象>獅>虎>豹>狼>狗>貓>鼠，鼠在陸地可吃象；僅鼠可入河，獅虎可躍河，敵方陷阱令戰力歸零。盲棋模式隨機隱藏全部 16 子。",
-    "help.lan.p": "同 Wi-Fi 下開啟「連線大廳」即可跨端直連，或透過 FaceTime 發起 SharePlay。僅房主需通行證，好友永遠免費加入！",
-    "help.restore.h": "7. 回復購買與聯絡支援",
-    "help.restore.p": "換機或重裝後，開啟「活棋館 → 全能通行證 → 回復購買」（支援家人共享）。聯絡信箱：cameoshell09@gmail.com。"
+    "help.lan.p": "同 Wi-Fi 下打開「連線大廳」即可免費跨端開房或加入，也可透過 FaceTime 發起 SharePlay 遠端對弈與即時觀戰！",
+
+    "help.restore.h": "7. 過場動畫、外觀設定與聯絡我們",
+
+    "help.restore.p": "可在「設定」中隨時開關 3D 過場動畫、手辦/經典木棋與音效。目前全部功能免費開放，無任何內購。聯絡信箱：cameoshell09@gmail.com。"
+
   },
   "ja": {
     "meta.home.title": "Gambit Parlor：3Dチェス・シャンチー・囲碁・闘獣棋",
@@ -789,7 +903,8 @@
     "meta.help.title": "ヘルプセンター・ルール＆対戦ガイド — Gambit Parlor",
     "meta.help.desc": "チェス・シャンチー・囲碁・闘獣棋のルール、ショートカット（⌘K / ⌘Y）、SharePlay/LAN、購入復元ガイド。",
     "meta.privacy.title": "プライバシーポリシー — Gambit Parlor（旧 Jungle Gambit）",
-    "meta.privacy.desc": "個人データ収集ゼロ、広告ゼロ。買い切りパスは Apple StoreKit 2 で処理し、LAN はローカル限定です。",
+    "meta.privacy.desc": "Gambit Parlor は個人データを一切収集せず、広告・課金ゼロで全機能を無料開放しています。",
+
     "nav.features": "特徴",
     "nav.platforms": "対応端末",
     "nav.animals": "どうぶつ図鑑",
@@ -803,7 +918,8 @@
     "hero.sub": "チェス・シャンチー・囲碁（9/13/19路）・闘獣棋を広告ゼロの1アプリに。3Dフィギュアとクラシック駒の即時切替、オフラインAI、LAN＆SharePlayに対応。",
     "hero.cta.primary": "App Store で入手",
     "hero.cta.secondary": "4ゲームを見る",
-    "hero.trust.free": "広告ゼロ・サブスクなし",
+    "hero.trust.free": "全機能無料・広告ゼロ・課金ゼロ",
+
     "hero.trust.privacy": "追跡ゼロ・ファミリー安心",
     "hero.trust.lang": "8言語・ライト＆ダーク",
     "hero.badge": "チェス・シャンチー・囲碁・闘獣棋",
@@ -861,6 +977,14 @@
     "platforms.vision.b1": "中央配置の420ptミニマルHUDで盤面に集中",
     "platforms.vision.b2": "ピンチドラッグで動物を動かし、細部のモデルや表情を間近で鑑賞",
     "platforms.vision.b3": "3DレイヤーのvisionOSアイコン＆iPhone・MacとのLANクロスプレイ",
+    "hero.cta.android": "Android APK をダウンロード",
+    "hero.cta.android_meta": "Android 8.0+ · 署名済み ARM64 APK（v2.0.0 · 53 MB）· 完全無料",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Android スマホ・タブレット向け 3D ボード",
+    "platforms.android.desc": "OpenGL ES 3.0 対応 3D 盤面：4大ボードゲーム、15本のカットシーン、3段階 AI、LAN 対戦を完全無料で収録。",
+    "platforms.android.b1": "駒のドラッグ操作と 3D カメラ回転・ピンチズームが干渉しない快適操作",
+    "platforms.android.b2": "署名済み ARM64 APK（Android 8.0+）、広告なし・トラッキングなし",
+    "platforms.android.b3": "ライト／ダークモード自動切替と 8 言語に対応",
     "animals.eyebrow": "8匹のどうぶつたち",
     "animals.title": "個性豊かなジャングル隊。",
     "animals.sub": "動物をタップするとランクと特技を確認でき、鳴き声も再生できます。",
@@ -884,19 +1008,24 @@
     "animal.1.desc": "ランク1・唯一川へ飛び込んで泳げる小さな英雄。陸上ではなんと最強のゾウを倒せます！",
     "faq.eyebrow": "よくある質問",
     "faq.title": "Q&A",
-    "faq.q1": "無料範囲と買い切りパスの違いは？",
-    "faq.a1": "闘獣棋は全機能ずっと無料。他3ゲームも初級/中級AI・2人対戦・参加は無料です。買い切りパス（$4.99）でマスターAIと部屋作成を解放します。",
+    "faq.q1": "現在はすべての機能が無料ですか？",
+
+    "faq.a1": "はい！チェス・シャンチー・囲碁・闘獣棋の4ゲーム、マスター含む3段階AI、15本の3Dカットシーン、2人対戦、LAN & SharePlay の部屋作成・参加すべて無料で広告・課金ゼロです。",
+
     "faq.q2": "Jungle Gambit はどうなりましたか？",
     "faq.a2": "Jungle Gambit は v2.0 で Gambit Parlor へ進化しました！闘獣棋はそのまま完全無料で、チェス・シャンチー・囲碁が加わりました。",
-    "faq.q3": "友達はパスなしで参加できますか？",
-    "faq.a3": "はい！部屋を作るホストのみ必要で、ゲストや観戦者は全端末から無料で参加できます。",
+    "faq.q3": "友達と無料で LAN や SharePlay ができますか？",
+
+    "faq.a3": "はい！全4ゲームで部屋の作成も参加も完全無料です。",
+
     "faq.q4": "3Dフィギュアとクラシック木駒を切り替えられますか？",
     "faq.a4": "はい。スタイル切替ボタン（Mac は ⌘Y）でいつでも即座に切り替えられます。",
     "cta.title": "Gambit Parlor をはじめよう",
     "cta.sub": "Apple 全端末で4つの3Dボードゲームを。広告ゼロ・追跡ゼロ。",
     "cta.help": "ヘルプセンターを開く",
     "footer.top": "トップへ戻る",
-    "footer.pledge": "広告ゼロ・追跡ゼロ・買い切りオプション。",
+    "footer.pledge": "広告ゼロ・追跡ゼロ・全機能無料開放。",
+
     "footer.copy": "© 2026 Gambit Parlor（旧 Jungle Gambit）· Apple 向けに制作。",
     "help.title": "ヘルプセンター＆4ゲームガイド",
     "help.sub": "4ゲームのルール、操作、SharePlay/LAN、購入復元のご案内。",
@@ -944,14 +1073,18 @@
     "priv.n1.p": "解析・広告・アカウント登録ゼロ。",
     "priv.n2.t": "ローカル LAN ＆ SharePlay",
     "priv.n2.p": "LAN はローカル Wi-Fi、SharePlay は FaceTime 経由。外部サーバーなし。",
-    "priv.n3.t": "Apple StoreKit 2 のみ",
-    "priv.n3.p": "買い切りパスの決済は Apple のみで処理されます。",
+    "priv.n3.t": "アプリ内課金ゼロ",
+
+    "priv.n3.p": "全4ゲームと全機能を課金・サブスクなしで無料公開しています。",
+
     "priv.s1.h": "1. 個人データの非収集",
     "priv.s1.p": "すべての処理は端末内で完結し、個人情報は一切収集しません。",
     "priv.s2.h": "2. ローカルネットワークと SharePlay",
     "priv.s2.p": "LAN は MultipeerConnectivity、SharePlay は GroupActivities のみ使用します。",
-    "priv.s3.h": "3. 買い切り課金（StoreKit 2）",
-    "priv.s3.p": "決済・ファミリー共有・検証はすべて Apple StoreKit 2 上で完結します。",
+    "priv.s3.h": "3. アプリ内課金ゼロ・広告ゼロ",
+
+    "priv.s3.p": "マスターAI、3Dカットシーン、LAN/SharePlay 部屋作成を含めすべて無料で、支払い情報を扱うことはありません。",
+
     "priv.s4.h": "4. 子どもと家族のプライバシー",
     "priv.s4.p": "データ収集・広告・外部チャットなしで、お子さまにも安心です。",
     "priv.s5.h": "5. ウェブサイトと連絡先",
@@ -978,8 +1111,10 @@
     "games.sub": "各ゲームをタップしてルール、駒スタイル、演出、効果音プレビューを確認できます。",
     "games.rulesLink": "ルールを見る",
     "games.playFoley": "効果音を再生",
-    "game.tier.free": "ずっと完全無料",
-    "game.tier.pass": "初級/中級＆2P無料・パスでマスター/作成",
+    "game.tier.free": "全機能無料開放",
+
+    "game.tier.pass": "全機能無料開放",
+
     "game.chess.title": "チェス",
     "game.chess.desc": "キャスリング・アンパッサン・昇格4択・チェックメイト・千日手・50手ルールまで完全対応。",
     "game.chess.style": "Q版ヒーロー ↔ スタントン木駒",
@@ -1007,20 +1142,34 @@
     "bento.privacy.title": "広告ゼロ・追跡ゼロ",
     "bento.privacy.body": "サブスク・ポップアップ・解析SDK・アカウント登録は一切ありません。",
     "pricing.eyebrow": "シンプルな価格",
-    "pricing.title": "無料で遊べて、気に入ったら買い切り。",
-    "pricing.sub": "サブスク・スタミナ・広告は一切なし。",
-    "pricing.free.tag": "ずっと無料 · ¥0",
-    "pricing.free.title": "スターター＆闘獣棋",
-    "pricing.free.li1": "闘獣棋の全機能がずっと無料（暗棋・マスターAI・部屋作成含む）",
-    "pricing.free.li2": "チェス・シャンチー・囲碁（9/13/19路）初級・中級 AI",
-    "pricing.free.li3": "ローカル2人対戦＆フィギュア↔クラシック切替",
-    "pricing.free.li4": "全4ゲームの LAN・SharePlay 部屋へ参加無料",
-    "pricing.pass.tag": "買い切り · $4.99",
-    "pricing.pass.title": "パーラー全解放パス",
-    "pricing.pass.li1": "チェス・シャンチー・囲碁のマスター AI を解放",
-    "pricing.pass.li2": "全4ゲームで LAN・SharePlay 部屋を作成（友達無料！）",
-    "pricing.pass.li3": "iPhone・iPad・Mac・Apple TV・Vision Pro 全端末対応",
-    "pricing.pass.li4": "ファミリー共有対応・サブスクなし・広告ゼロ",
+    "pricing.title": "全機能無料。広告ゼロ。",
+
+    "pricing.sub": "サブスクなし・アプリ内課金なし・広告なし。",
+
+    "pricing.free.tag": "無料 · ¥0",
+
+    "pricing.free.title": "4大クラシック 3D ボードゲーム全解放",
+
+    "pricing.free.li1": "チェス・シャンチー・囲碁（9/13/19路）・闘獣棋",
+
+    "pricing.free.li2": "全ゲームでマスター含む3段階オフラインAI",
+
+    "pricing.free.li3": "3Dフィギュア↔クラシック切替と15本の3Dカットシーン",
+
+    "pricing.free.li4": "2人対戦、LAN・SharePlay の部屋作成と参加がすべて無料",
+
+    "pricing.pass.tag": "広告ゼロ・課金ゼロ",
+
+    "pricing.pass.title": "家族安心・プライバシー重視",
+
+    "pricing.pass.li1": "広告ゼロ・追跡SDKゼロ・アカウント不要",
+
+    "pricing.pass.li2": "サブスクなし・ペイウォールなし",
+
+    "pricing.pass.li3": "iPhone / iPad / Mac / Apple TV / Vision Pro 対応",
+
+    "pricing.pass.li4": "8言語対応・ライト＆ダークモード自動切替",
+
     "help.toc.chess": "チェスルール",
     "help.toc.xiangqi": "シャンチールール",
     "help.toc.go": "囲碁ルール",
@@ -1034,9 +1183,12 @@
     "help.go.p": "黒白交互に着手。残り1呼吸のアタリは震えて通知。2連続パスで中国ルール（白コミ7.5目）計算。",
     "help.jungle.h": "4. 闘獣棋（9×7 クラシック＆暗棋）",
     "help.jungle.p": "象>獅>虎>豹>狼>犬>猫>鼠、鼠は陸上で象に勝てます。川跳び・罠・暗棋モードも完全無料。",
-    "help.lan.p": "同一 Wi-Fi で LAN、または FaceTime で SharePlay 遠隔対戦が可能。ホストがパスを持っていれば友達は参加無料です！",
-    "help.restore.h": "7. 購入の復元＆お問い合わせ",
-    "help.restore.p": "機種変更や再インストール時は「パーラー → パス → 購入を復元」。連絡先：cameoshell09@gmail.com。"
+    "help.lan.p": "同じWi-Fiで「マルチプレイヤー」から無料で部屋を作成・参加できます。FaceTime SharePlay でも無料で対戦・観戦可能です。",
+
+    "help.restore.h": "7. カットシーン設定・お問い合わせ",
+
+    "help.restore.p": "設定から3Dカットシーン・駒スタイル・効果音をいつでも切替可能です。全機能無料・課金なし。連絡先：cameoshell09@gmail.com。"
+
   },
   "ko": {
     "meta.home.title": "Gambit Parlor: 3D 체스·샹치·바둑·동물 장기",
@@ -1044,7 +1196,8 @@
     "meta.help.title": "도움말·규칙 & 멀티플레이 가이드 — Gambit Parlor",
     "meta.help.desc": "체스·샹치·바둑·동물 장기 규칙, 단축키(⌘K / ⌘Y), SharePlay/LAN 및 구매 복원 안내.",
     "meta.privacy.title": "개인정보 처리방침 — Gambit Parlor (구 Jungle Gambit)",
-    "meta.privacy.desc": "개인 데이터 수집 제로, 광고 제로. 패스는 Apple StoreKit 2로 처리되며 LAN은 로컬 전용입니다.",
+    "meta.privacy.desc": "Gambit Parlor는 개인 데이터를 수집하지 않으며 광고·인앱 결제 없이 전 기능을 무료 제공합니다.",
+
     "nav.features": "특징",
     "nav.platforms": "플랫폼",
     "nav.animals": "동물 도감",
@@ -1058,7 +1211,8 @@
     "hero.sub": "체스·샹치·바둑(9/13/19줄)·동물 장기를 광고 없는 하나의 앱에! 3D 피규어↔클래식 전환, 오프라인 AI, LAN & SharePlay 지원.",
     "hero.cta.primary": "App Store에서 받기",
     "hero.cta.secondary": "4개 게임 보기",
-    "hero.trust.free": "광고 제로 · 구독 없음",
+    "hero.trust.free": "전 기능 무료 · 광고 제로 · 결제 제로",
+
     "hero.trust.privacy": "추적 제로 · 가족 안심",
     "hero.trust.lang": "8개 언어 · 라이트&다크",
     "hero.badge": "체스 · 샹치 · 바둑 · 동물 장기",
@@ -1116,6 +1270,14 @@
     "platforms.vision.b1": "시야를 가리지 않는 중앙 420pt 플로팅 HUD",
     "platforms.vision.b2": "핀치 드래그로 동물을 옮기고 가까이에서 모델과 표정 감상",
     "platforms.vision.b3": "3D 레이어 visionOS 아이콘 및 iPhone·Mac 크로스 LAN 대전",
+    "hero.cta.android": "Android APK 다운로드",
+    "hero.cta.android_meta": "Android 8.0+ · 서명된 ARM64 APK (v2.0.0 · 53 MB) · 100% 무료",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Android 스마트폰·태블릿용 3D 보드",
+    "platforms.android.desc": "네이티브 OpenGL ES 3.0 3D 보드: 4대 보드게임, 15개 컷신, 3단계 AI 및 LAN 멀티플레이어 전면 무료 개방.",
+    "platforms.android.b1": "3D 카메라 회전·확대와 충돌 없는 부드러운 터치 드래그 착수",
+    "platforms.android.b2": "서명된 ARM64 APK (Android 8.0+), 광고·추적·인앱결제 제로",
+    "platforms.android.b3": "라이트·다크 모드 자동 전환 및 8개 언어 지원",
     "animals.eyebrow": "8종 동물 도감",
     "animals.title": "귀여운 정글 친구들을 만나보세요.",
     "animals.sub": "동물을 탭하면 등급과 특수 규칙을 확인하고 목소리도 들어볼 수 있습니다.",
@@ -1139,19 +1301,24 @@
     "animal.1.desc": "등급 1 · 유일하게 강으로 뛰어들어 수영할 수 있으며, 육지에서는 거대한 코끼리를 잡는 작은 영웅!",
     "faq.eyebrow": "자주 묻는 질문",
     "faq.title": "FAQ",
-    "faq.q1": "무료 기능과 올액세스 패스의 차이는 무엇인가요?",
-    "faq.a1": "동물 장기는 전 기능 무료이며, 나머지 3종도 쉬움/보통 AI·로컬 2인·방 참가는 무료입니다. 일회성 패스($4.99)로 마스터 AI와 방 생성을 해제합니다.",
+    "faq.q1": "현재 모든 기능이 무료인가요?",
+
+    "faq.a1": "네! 체스·샹치·바둑·동물 장기 4종, 마스터 포함 3단계 AI, 15편의 3D 컷신, 피규어/클래식 전환, 로컬 2인, LAN·SharePlay 방 생성 및 참가까지 모두 무료입니다.",
+
     "faq.q2": "기존 Jungle Gambit은 어떻게 되었나요?",
     "faq.a2": "Jungle Gambit이 v2.0에서 Gambit Parlor로 업그레이드되었습니다! 동물 장기는 계속 무료이며 체스·샹치·바둑이 추가되었습니다.",
-    "faq.q3": "친구는 패스 없이 참가할 수 있나요?",
-    "faq.a3": "네! 방을 만드는 호스트만 필요하며, 초대된 친구와 관전자는 모두 무료로 참가합니다.",
+    "faq.q3": "친구와 무료로 LAN·SharePlay를 할 수 있나요?",
+
+    "faq.a3": "네! 모든 게임에서 방 생성과 참가 모두 무료로 지원됩니다.",
+
     "faq.q4": "3D 피규어와 클래식 목재 말을 전환할 수 있나요?",
     "faq.a4": "네, 스타일 전환 버튼(Mac은 ⌘Y)으로 언제든 즉시 바꿀 수 있습니다.",
     "cta.title": "Gambit Parlor에 입장해 볼까요?",
     "cta.sub": "Apple 전 기기에서 즐기는 4대 3D 보드게임. 광고·추적 제로.",
     "cta.help": "도움말 센터 열기",
     "footer.top": "맨 위로",
-    "footer.pledge": "광고 제로 · 추적 제로 · 선택형 일회성 구매.",
+    "footer.pledge": "광고 제로 · 추적 제로 · 전 기능 무료 개방.",
+
     "footer.copy": "© 2026 Gambit Parlor (구 Jungle Gambit) · Apple 생태계 전용 제작.",
     "help.title": "도움말 및 4게임 가이드",
     "help.sub": "4게임 규칙, 단축키, SharePlay/LAN 및 구매 복원 안내.",
@@ -1199,14 +1366,18 @@
     "priv.n1.p": "분석·광고·회원가입 제로.",
     "priv.n2.t": "로컬 LAN & SharePlay",
     "priv.n2.p": "LAN은 로컬 Wi-Fi, SharePlay는 FaceTime 경유. 외부 서버 없음.",
-    "priv.n3.t": "Apple StoreKit 2 전용",
-    "priv.n3.p": "선택형 일회성 패스 결제는 Apple에서만 처리됩니다.",
+    "priv.n3.t": "인앱 결제 제로",
+
+    "priv.n3.p": "모든 게임과 기능이 무료로 열려 있으며 결제 정보를 다루지 않습니다.",
+
     "priv.s1.h": "1. 개인 데이터 미수집",
     "priv.s1.p": "모든 처리는 기기 내에서만 이뤄지며 개인정보를 수집하지 않습니다.",
     "priv.s2.h": "2. 로컬 네트워크 및 SharePlay",
     "priv.s2.p": "LAN은 MultipeerConnectivity, SharePlay는 GroupActivities만 사용합니다.",
-    "priv.s3.h": "3. 선택형 일회성 구매 (StoreKit 2)",
-    "priv.s3.p": "결제·가족 공유·영수증 검증은 모두 Apple StoreKit 2에서 처리됩니다.",
+    "priv.s3.h": "3. 인앱 결제 및 광고 제로",
+
+    "priv.s3.p": "마스터 AI, 3D 컷신, LAN/SharePlay 방 생성까지 모두 무료이며 광고·구독·결제가 없습니다.",
+
     "priv.s4.h": "4. 어린이 및 가족 개인정보",
     "priv.s4.p": "데이터 수집·광고·공개 채팅이 없어 어린이에게 안전합니다.",
     "priv.s5.h": "5. 웹사이트 개인정보 및 문의",
@@ -1233,8 +1404,10 @@
     "games.sub": "각 게임을 눌러 규칙, 피규어/클래식 스타일, 특수 연출과 효과음을 미리 들어보세요.",
     "games.rulesLink": "전체 규칙 보기",
     "games.playFoley": "효과음 듣기",
-    "game.tier.free": "영원히 완전 무료",
-    "game.tier.pass": "쉬움/보통·2P 무료 · 패스로 마스터/방 생성",
+    "game.tier.free": "전 기능 무료 개방",
+
+    "game.tier.pass": "전 기능 무료 개방",
+
     "game.chess.title": "체스",
     "game.chess.desc": "캐슬링·앙파상·승진 4종·체크메이트·스테일메이트·3회 반복·50수 규칙 완벽 지원.",
     "game.chess.style": "치비 영웅 ↔ 스탠턴 목재 말",
@@ -1262,20 +1435,34 @@
     "bento.privacy.title": "광고 제로 · 추적 제로",
     "bento.privacy.body": "구독·팝업·분석 SDK·회원가입이 전혀 없습니다.",
     "pricing.eyebrow": "합리적인 가격",
-    "pricing.title": "무료로 즐기고, 원할 때 한 번만 구매.",
-    "pricing.sub": "구독·에너지 제한·광고 없음.",
-    "pricing.free.tag": "영원히 무료 · ₩0",
-    "pricing.free.title": "스타터 & 동물 장기",
-    "pricing.free.li1": "동물 장기 전 기능 영구 무료 (블라인드·마스터 AI·방 생성)",
-    "pricing.free.li2": "체스·샹치·바둑(9/13/19줄) 쉬움·보통 오프라인 AI",
-    "pricing.free.li3": "로컬 2인 대전 및 피규어↔클래식 전환",
-    "pricing.free.li4": "4개 게임 모든 LAN·SharePlay 방 무료 참가",
-    "pricing.pass.tag": "일회성 구매 · $4.99",
-    "pricing.pass.title": "팔러 올액세스 패스",
-    "pricing.pass.li1": "체스·샹치·바둑 마스터 AI 잠금 해제",
-    "pricing.pass.li2": "4개 게임 모두 LAN·SharePlay 방 생성(친구 무료!)",
-    "pricing.pass.li3": "iPhone·iPad·Mac·Apple TV·Vision Pro 전 기기 통합",
-    "pricing.pass.li4": "가족 공유 지원 · 구독 없음 · 광고 제로",
+    "pricing.title": "전 기능 무료 개방. 광고 제로.",
+
+    "pricing.sub": "구독 없음, 인앱 결제 없음, 광고 없음.",
+
+    "pricing.free.tag": "무료 · $0",
+
+    "pricing.free.title": "4대 클래식 3D 보드게임 전체",
+
+    "pricing.free.li1": "체스·샹치·바둑(9/13/19줄)·동물 장기",
+
+    "pricing.free.li2": "전 게임 마스터 포함 3단계 오프라인 AI",
+
+    "pricing.free.li3": "3D 피규어↔클래식 전환 및 15편의 3D 컷신",
+
+    "pricing.free.li4": "로컬 2인 및 LAN·SharePlay 방 생성/참가 무료",
+
+    "pricing.pass.tag": "광고 제로 · 결제 제로",
+
+    "pricing.pass.title": "가족 친화 · 프라이버시 우선",
+
+    "pricing.pass.li1": "광고 없음, 추적 SDK 없음, 계정 불필요",
+
+    "pricing.pass.li2": "구독·페이월·대기 시간 없음",
+
+    "pricing.pass.li3": "iPhone / iPad / Mac / Apple TV / Vision Pro 지원",
+
+    "pricing.pass.li4": "8개 언어 및 라이트/다크 모드 자동 전환",
+
     "help.toc.chess": "체스 규칙",
     "help.toc.xiangqi": "샹치 규칙",
     "help.toc.go": "바둑 규칙",
@@ -1289,9 +1476,12 @@
     "help.go.p": "흑백 교대 착수. 활로 1개(단수) 돌은 떨리며 경고합니다. 연속 2회 패스로 중국식 계가(백 덤 7.5).",
     "help.jungle.h": "4. 동물 장기 / 투수기 (9×7)",
     "help.jungle.p": "코끼리>사자>호랑이>표범>늑대>개>고양이>쥐, 쥐가 코끼리를 잡습니다. 강 점프·함정·블라인드 모드 포함.",
-    "help.lan.p": "같은 Wi-Fi에서 LAN, 또는 FaceTime SharePlay 원격 대전 가능. 호스트만 패스가 있으면 친구는 무료로 참가합니다!",
-    "help.restore.h": "7. 구매 복원 및 문의",
-    "help.restore.p": "기기 변경/재설치 시 로비 → 패스 → 구매 복원. 문의: cameoshell09@gmail.com."
+    "help.lan.p": "같은 Wi-Fi에서 멀티플레이어 → 방 만들기/참가로 무료 대국이 가능하며, FaceTime SharePlay도 무료로 즐길 수 있습니다.",
+
+    "help.restore.h": "7. 컷신·외관 설정 및 문의",
+
+    "help.restore.p": "설정에서 3D 컷신, 피규어/클래식, 효과음을 언제든 켜고 끌 수 있습니다. 문의: cameoshell09@gmail.com."
+
   },
   "fr": {
     "meta.home.title": "Gambit Parlor : Échecs, Xiangqi, Go & Animaux 3D pour Apple",
@@ -1299,7 +1489,8 @@
     "meta.help.title": "Aide, Règles & Multijoueur — Gambit Parlor",
     "meta.help.desc": "Règles Échecs, Xiangqi, Go et Animaux, raccourcis (⌘K / ⌘Y), SharePlay/LAN et restauration d’achats.",
     "meta.privacy.title": "Confidentialité — Gambit Parlor (ex-Jungle Gambit)",
-    "meta.privacy.desc": "Zéro donnée personnelle, zéro pub, StoreKit 2 géré par Apple et LAN strictement local.",
+    "meta.privacy.desc": "Gambit Parlor ne collecte aucune donnée, zéro pub, zéro achat intégré et LAN strictement local.",
+
     "nav.features": "Fonctions",
     "nav.platforms": "Plateformes",
     "nav.animals": "Animaux",
@@ -1313,7 +1504,8 @@
     "hero.sub": "Gambit Parlor réunit Échecs (8×8), Xiangqi (10×9), Go (9/13/19) et Dou Shou Qi (9×7) sans pub. Basculez entre figurines 3D et bois classique, jouez hors ligne ou via SharePlay et LAN.",
     "hero.cta.primary": "Télécharger sur l’App Store",
     "hero.cta.secondary": "Découvrir les 4 jeux",
-    "hero.trust.free": "Zéro pub · Zéro abonnement",
+    "hero.trust.free": "100 % gratuit · Zéro pub · Zéro achat",
+
     "hero.trust.privacy": "Zéro suivi · Famille",
     "hero.trust.lang": "8 langues · Clair & Sombre",
     "hero.badge": "Échecs · Xiangqi · Go · Animaux",
@@ -1371,6 +1563,14 @@
     "platforms.vision.b1": "Capsule d'état centrée de 420 pt sans encombrement visuel",
     "platforms.vision.b2": "Pincez et glissez les animaux ou admirez leurs expressions de près",
     "platforms.vision.b3": "Icône visionOS 3D multicouche et LAN compatible iPhone & Mac",
+    "hero.cta.android": "Télécharger l'APK Android",
+    "hero.cta.android_meta": "Android 8.0+ · APK ARM64 signé (v2.0.0 · 53 Mo) · 100 % gratuit",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Plateau 3D pour téléphones et tablettes Android",
+    "platforms.android.desc": "Moteur 3D OpenGL ES 3.0 natif : les 4 jeux, 15 cinématiques, 3 niveaux d'IA et multijoueur LAN gratuits.",
+    "platforms.android.b1": "Glisser-déposer tactile fluide sans conflit avec la rotation 3D ou le zoom",
+    "platforms.android.b2": "APK ARM64 signé (Android 8.0+) sans publicité ni suivi",
+    "platforms.android.b3": "Thème clair/sombre adaptatif et interface en 8 langues",
     "animals.eyebrow": "Les 8 animaux",
     "animals.title": "Découvrez l'escouade de la jungle.",
     "animals.sub": "Touchez un animal pour voir son rang, son pouvoir et écouter son cri.",
@@ -1394,19 +1594,24 @@
     "animal.1.desc": "Rang 1 · Le seul animal capable de nager en rivière et de battre le grand Éléphant sur la terre ferme !",
     "faq.eyebrow": "Questions fréquentes",
     "faq.title": "Tout savoir en un clin d'œil",
-    "faq.q1": "Qu’est-ce qui est gratuit et qu’inclut le Pass Accès Complet ?",
-    "faq.a1": "Dou Shou Qi reste 100 % gratuit à vie. Échecs, Xiangqi et Go incluent gratuitement l’IA Facile/Moyen, le 2J local, toutes les tailles et rejoindre les salons. Le Pass unique (4,99 $) débloque l’IA Maître et l’hébergement.",
+    "faq.q1": "Gambit Parlor est-il entièrement gratuit ?",
+
+    "faq.a1": "Oui ! Les 4 jeux, les 3 niveaux d’IA (Maître inclus), les 15 cinématiques 3D, le mode Figurines/Classique, le 2J local ainsi que la création et l’accès aux salons LAN/SharePlay sont 100 % gratuits, sans pub ni achat intégré.",
+
     "faq.q2": "Qu’est-il advenu de Jungle Gambit ?",
     "faq.a2": "Jungle Gambit devient Gambit Parlor en v2.0 ! Les joueurs gardent 100 % du Dou Shou Qi gratuit, rejoint par les Échecs, Xiangqi et Go.",
-    "faq.q3": "Mes amis peuvent-ils rejoindre sans le Pass ?",
-    "faq.a3": "Oui ! Seul l’hôte a besoin du Pass pour créer un salon. Les invités et spectateurs rejoignent gratuitement.",
+    "faq.q3": "Mes amis peuvent-ils jouer gratuitement en LAN ou SharePlay ?",
+
+    "faq.a3": "Oui ! Créer et rejoindre des salons LAN ou SharePlay est totalement gratuit sur tous les appareils Apple.",
+
     "faq.q4": "Puis-je passer entre figurines 3D et pièces classiques ?",
     "faq.a4": "Oui — appuyez sur le bouton de style (ou ⌘Y sur Mac) à tout moment.",
     "cta.title": "Prêt à entrer dans Gambit Parlor ?",
     "cta.sub": "Quatre classiques 3D sur tous vos appareils Apple. Zéro pub, zéro suivi.",
     "cta.help": "Ouvrir le centre d'aide",
     "footer.top": "Haut de page",
-    "footer.pledge": "Zéro pub. Zéro suivi. Un achat optionnel unique.",
+    "footer.pledge": "Zéro pub. Zéro suivi. 100 % gratuit et débloqué.",
+
     "footer.copy": "© 2026 Gambit Parlor (ex-Jungle Gambit) · Conçu pour Apple.",
     "help.title": "Centre d’aide & guide des 4 jeux",
     "help.sub": "Règles des 4 jeux, raccourcis, SharePlay/LAN et restauration du Pass.",
@@ -1454,14 +1659,18 @@
     "priv.n1.p": "Zéro suivi, zéro pub, zéro compte requis.",
     "priv.n2.t": "LAN local & SharePlay",
     "priv.n2.p": "LAN pair-à-pair et SharePlay via FaceTime — zéro serveur externe.",
-    "priv.n3.t": "Apple StoreKit 2 uniquement",
-    "priv.n3.p": "L’achat unique optionnel est traité uniquement par Apple.",
+    "priv.n3.t": "Zéro achat intégré",
+
+    "priv.n3.p": "Les 4 jeux et toutes les fonctions sont ouverts gratuitement sans aucune donnée bancaire.",
+
     "priv.s1.h": "1. Zéro donnée personnelle collectée",
     "priv.s1.p": "Gambit Parlor fonctionne 100 % localement sur vos appareils Apple sans collecter aucune donnée personnelle.",
     "priv.s2.h": "2. Réseau local & SharePlay",
     "priv.s2.p": "Le LAN utilise MultipeerConnectivity uniquement en local ; SharePlay utilise GroupActivities.",
-    "priv.s3.h": "3. Achat unique optionnel (StoreKit 2)",
-    "priv.s3.p": "Le paiement et le Partage familial de com.luopeike.junglegambit.parlor_pass sont gérés uniquement par Apple.",
+    "priv.s3.h": "3. Zéro achat intégré et zéro publicité",
+
+    "priv.s3.p": "L’IA Maître, les cinématiques 3D et l’hébergement LAN/SharePlay sont gratuits sans abonnement, sans pub et sans achat intégré.",
+
     "priv.s4.h": "4. Vie privée des enfants",
     "priv.s4.p": "Sans collecte, sans pub ni chat public, Gambit Parlor est sûr pour les enfants (COPPA / GDPR-K).",
     "priv.s5.h": "5. Confidentialité du site & Contact",
@@ -1488,8 +1697,10 @@
     "games.sub": "Sélectionnez un jeu pour découvrir ses règles, ses styles figurines/bois, ses animations et écouter son bruitage.",
     "games.rulesLink": "Voir les règles",
     "games.playFoley": "Écouter l’effet",
-    "game.tier.free": "100 % gratuit à vie",
-    "game.tier.pass": "IA Facile/Moy & 2J gratuits · Pass : Maître/Hôte",
+    "game.tier.free": "100 % gratuit · Tout inclus",
+
+    "game.tier.pass": "100 % gratuit · Tout inclus",
+
     "game.chess.title": "Échecs",
     "game.chess.desc": "Règles FIDE complètes : roque, prise en passant, promotion à 4 choix, échec et mat, pat, triple répétition et 50 coups.",
     "game.chess.style": "Héros 3D ↔ Bois Staunton",
@@ -1517,20 +1728,34 @@
     "bento.privacy.title": "Zéro pub. Zéro suivi.",
     "bento.privacy.body": "Aucun abonnement, aucune pop-up, aucun SDK d’analyse ni compte requis.",
     "pricing.eyebrow": "Tarification juste",
-    "pricing.title": "Gratuit pour jouer. Un seul achat pour tout débloquer.",
-    "pricing.sub": "Aucun abonnement, aucune jauge d’énergie, aucune pub.",
-    "pricing.free.tag": "Gratuit à vie · 0 €",
-    "pricing.free.title": "Découverte & Dou Shou Qi",
-    "pricing.free.li1": "100 % du Dou Shou Qi (Classique, Mystère, IA Maître et LAN/SharePlay)",
-    "pricing.free.li2": "Échecs, Xiangqi et Go (9/13/19) avec IA Facile/Moyen hors ligne",
-    "pricing.free.li3": "Mode 2J local et bascule Figurines ↔ Classique",
-    "pricing.free.li4": "Rejoignez gratuitement tous les salons LAN & SharePlay",
-    "pricing.pass.tag": "Achat unique · 4,99 $",
-    "pricing.pass.title": "Pass Accès Complet",
-    "pricing.pass.li1": "Débloquez l’IA Maître pour Échecs, Xiangqi & Go",
-    "pricing.pass.li2": "Créez des salons LAN & SharePlay (amis gratuits !)",
-    "pricing.pass.li3": "Universel sur iPhone, iPad, Mac, Apple TV & Vision Pro",
-    "pricing.pass.li4": "Partage familial · Zéro abonnement · Zéro pub",
+    "pricing.title": "100 % gratuit. Toutes fonctions ouvertes.",
+
+    "pricing.sub": "Sans abonnement, sans achat intégré, sans publicité.",
+
+    "pricing.free.tag": "Gratuit · 0 €",
+
+    "pricing.free.title": "Les 4 jeux 3D complets",
+
+    "pricing.free.li1": "Échecs, Xiangqi, Go (9/13/19) et Échecs des animaux",
+
+    "pricing.free.li2": "Les 3 niveaux d’IA hors ligne (Maître inclus) partout",
+
+    "pricing.free.li3": "Figurines 3D ↔ Classique et 15 cinématiques 3D",
+
+    "pricing.free.li4": "2J local + création et accès LAN/SharePlay gratuits",
+
+    "pricing.pass.tag": "Zéro pub · Zéro achat",
+
+    "pricing.pass.title": "Famille & confidentialité",
+
+    "pricing.pass.li1": "Zéro publicité, zéro suivi, aucun compte requis",
+
+    "pricing.pass.li2": "Sans abonnement, sans barrière payante",
+
+    "pricing.pass.li3": "iPhone, iPad, Mac, Apple TV et Vision Pro",
+
+    "pricing.pass.li4": "8 langues et mode Clair/Sombre adaptatif",
+
     "help.toc.chess": "Règles Échecs",
     "help.toc.xiangqi": "Règles Xiangqi",
     "help.toc.go": "Règles Go",
@@ -1544,9 +1769,12 @@
     "help.go.p": "Placez alternativement les pierres. Les groupes à 1 liberté tremblent (Atari). Deux passes concluent au score chinois (+7,5 komi).",
     "help.jungle.h": "4. Dou Shou Qi (9×7)",
     "help.jungle.p": "Éléphant (8) > Lion (7) > Tigre (6) > Léopard (5) > Loup (4) > Chien (3) > Chat (2) > Rat (1) > Éléphant ! Mode Boîte Mystère inclus.",
-    "help.lan.p": "Connectez vos appareils au même Wi-Fi pour le LAN ou lancez SharePlay sur FaceTime. Un seul hôte avec le Pass suffit — vos amis rejoignent gratuitement !",
-    "help.restore.h": "7. Restaurer les achats & Contact",
-    "help.restore.p": "Nouvel appareil ? Ouvrez Salon → Pass → Restaurer les achats (Partage familial inclus). Support : cameoshell09@gmail.com."
+    "help.lan.p": "Sur le même Wi-Fi, ouvrez Multijoueur pour créer ou rejoindre une partie gratuitement, ou lancez FaceTime SharePlay gratuitement !",
+
+    "help.restore.h": "7. Cinématiques, styles et contact",
+
+    "help.restore.p": "Activez ou coupez les cinématiques 3D, le mode Classique et les sons dans Réglages. Tout est gratuit. Contact : cameoshell09@gmail.com."
+
   },
   "de": {
     "meta.home.title": "Gambit Parlor: 3D-Schach, Xiangqi, Go & Tierschach für Apple",
@@ -1554,7 +1782,8 @@
     "meta.help.title": "Hilfe, Regeln & Mehrspieler — Gambit Parlor",
     "meta.help.desc": "Regeln für Schach, Xiangqi, Go & Tierschach, Shortcuts (⌘K / ⌘Y), SharePlay/LAN und Käufe wiederherstellen.",
     "meta.privacy.title": "Datenschutz — Gambit Parlor (ehem. Jungle Gambit)",
-    "meta.privacy.desc": "Keine persönlichen Daten, keine Werbung, StoreKit 2 über Apple und rein lokales LAN.",
+    "meta.privacy.desc": "Gambit Parlor sammelt keine Daten, zeigt keine Werbung und enthält keine In-App-Käufe.",
+
     "nav.features": "Funktionen",
     "nav.platforms": "Plattformen",
     "nav.animals": "Tiere",
@@ -1568,7 +1797,8 @@
     "hero.sub": "Gambit Parlor vereint Schach (8×8), Xiangqi (10×9), Go (9/13/19) und Tierschach (9×7) ohne Werbung. Live zwischen 3D-Figuren und Holz wechseln, offline oder per SharePlay & LAN spielen.",
     "hero.cta.primary": "Im App Store laden",
     "hero.cta.secondary": "4 Spiele entdecken",
-    "hero.trust.free": "Keine Werbung · Kein Abo",
+    "hero.trust.free": "100 % kostenlos · Keine Werbung",
+
     "hero.trust.privacy": "Kein Tracking · Familie",
     "hero.trust.lang": "8 Sprachen · Hell & Dunkel",
     "hero.badge": "Schach · Xiangqi · Go · Tierschach",
@@ -1626,6 +1856,14 @@
     "platforms.vision.b1": "Zentrierte 420-pt-Kapsel ohne visuelle Ablenkung",
     "platforms.vision.b2": "Figuren per Pinch-Drag ziehen und Animationen aus der Nähe betrachten",
     "platforms.vision.b3": "3D-geschichtetes visionOS-Icon & LAN-Crossplay mit iPhone & Mac",
+    "hero.cta.android": "Android-APK herunterladen",
+    "hero.cta.android_meta": "Android 8.0+ · Signierte ARM64-APK (v2.0.0 · 53 MB) · 100 % kostenlos",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "3D-Spielbrett für Android-Smartphones & Tablets",
+    "platforms.android.desc": "Natives OpenGL-ES-3.0-3D-Brett: alle 4 Spiele, 15 Zwischensequenzen, 3 KI-Stufen und LAN-Mehrspieler kostenlos.",
+    "platforms.android.b1": "Flüssiges Ziehen der Figuren ohne Konflikt mit 3D-Kamera oder Pinch-Zoom",
+    "platforms.android.b2": "Signierte ARM64-APK (Android 8.0+) ohne Werbung und Tracking",
+    "platforms.android.b3": "Adaptives Hell-/Dunkel-Design in 8 Sprachen",
     "animals.eyebrow": "8 Tiere im Überblick",
     "animals.title": "Lerne das Dschungel-Team kennen.",
     "animals.sub": "Tippe ein Tier an, um Rang und Spezialfähigkeit zu sehen und seine Stimme abzuspielen.",
@@ -1649,19 +1887,24 @@
     "animal.1.desc": "Rang 1 · Das einzige Tier, das schwimmen und an Land den mächtigen Elefanten besiegen kann!",
     "faq.eyebrow": "Häufige Fragen",
     "faq.title": "FAQ",
-    "faq.q1": "Was ist gratis und was bietet der Komplett-Pass?",
-    "faq.a1": "Tierschach bleibt 100 % gratis. Schach, Xiangqi und Go enthalten Leichte/Mittlere KI, Lokal zu Zweit und Beitreten gratis. Der einmalige Pass (4,99 $) schaltet Meister-KI und Hosting frei.",
+    "faq.q1": "Ist Gambit Parlor aktuell komplett kostenlos?",
+
+    "faq.a1": "Ja! Alle 4 Spiele, alle 3 KI-Stufen inkl. Meister-KI, 15 3D-Zwischensequenzen, Figuren-/Klassik-Wechsel, lokales 2P sowie LAN- & SharePlay-Hosting und -Beitritt sind komplett kostenlos ohne Werbung oder In-App-Käufe.",
+
     "faq.q2": "Was ist aus Jungle Gambit geworden?",
     "faq.a2": "Jungle Gambit wurde zu Gambit Parlor v2.0! Tierschach bleibt 100 % gratis – ergänzt um Schach, Xiangqi und Go in derselben App.",
-    "faq.q3": "Können Freunde ohne Pass beitreten?",
-    "faq.a3": "Ja! Nur der Host benötigt den Pass zum Erstellen. Gäste und Zuschauer treten auf allen Apple-Geräten gratis bei.",
+    "faq.q3": "Können Freunde kostenlos per LAN oder SharePlay mitspielen?",
+
+    "faq.a3": "Ja! Sowohl das Hosten als auch das Beitreten ist für alle 4 Spiele kostenlos.",
+
     "faq.q4": "Kann ich zwischen 3D-Figuren und Holz wechseln?",
     "faq.a4": "Ja – tippe jederzeit auf den Stil-Umschalter (oder drücke ⌘Y auf dem Mac).",
     "cta.title": "Bereit für Gambit Parlor?",
     "cta.sub": "Vier 3D-Klassiker auf allen Apple-Geräten. Ohne Werbung und Tracking.",
     "cta.help": "Hilfe-Center öffnen",
     "footer.top": "Nach oben",
-    "footer.pledge": "Keine Werbung. Kein Tracking. Ein fairer Einmalkauf.",
+    "footer.pledge": "Null Werbung. Null Tracking. Komplett kostenlos.",
+
     "footer.copy": "© 2026 Gambit Parlor (ehem. Jungle Gambit) · Für Apple-Plattformen.",
     "help.title": "Hilfe-Center & 4-Spiele-Guide",
     "help.sub": "Regeln aller 4 Spiele, Shortcuts, SharePlay/LAN und Kaufwiederherstellung.",
@@ -1709,14 +1952,18 @@
     "priv.n1.p": "Kein Tracking, keine Werbung, kein Konto.",
     "priv.n2.t": "Lokales LAN & SharePlay",
     "priv.n2.p": "Peer-to-Peer im WLAN und SharePlay über FaceTime – keine externen Server.",
-    "priv.n3.t": "Nur Apple StoreKit 2",
-    "priv.n3.p": "Der optionale Einmalkauf läuft ausschließlich über Apple.",
+    "priv.n3.t": "Keine In-App-Käufe",
+
+    "priv.n3.p": "Alle 4 Spiele und Funktionen sind kostenlos ohne Bezahlschranken oder Zahlungsdaten.",
+
     "priv.s1.h": "1. Keine Erhebung personenbezogener Daten",
     "priv.s1.p": "Gambit Parlor läuft komplett lokal auf Ihren Apple-Geräten ohne Erfassung persönlicher Daten.",
     "priv.s2.h": "2. Lokales Netzwerk & SharePlay",
     "priv.s2.p": "LAN nutzt MultipeerConnectivity nur lokal; SharePlay nutzt GroupActivities.",
-    "priv.s3.h": "3. Optionaler Einmalkauf (StoreKit 2)",
-    "priv.s3.p": "Zahlung und Familienfreigabe für com.luopeike.junglegambit.parlor_pass laufen ausschließlich über Apple.",
+    "priv.s3.h": "3. Keine In-App-Käufe & keine Werbung",
+
+    "priv.s3.p": "Meister-KI, 3D-Zwischensequenzen und LAN/SharePlay-Hosting sind ohne Abo, Werbung oder In-App-Käufe freigeschaltet.",
+
     "priv.s4.h": "4. Kinder- & Familiendatenschutz",
     "priv.s4.p": "Ohne Datenerfassung, Werbung oder fremden Chat ist Gambit Parlor kindersicher (COPPA/GDPR-K).",
     "priv.s5.h": "5. Website-Datenschutz & Kontakt",
@@ -1743,8 +1990,10 @@
     "games.sub": "Wähle ein Spiel für Regeln, Figuren-/Klassik-Stile, Spezial-Animationen und eine Sound-Vorschau.",
     "games.rulesLink": "Vollständige Regeln",
     "games.playFoley": "Sound anhören",
-    "game.tier.free": "100 % dauerhaft gratis",
-    "game.tier.pass": "Leicht/Mittel & 2P gratis · Pass: Meister/Host",
+    "game.tier.free": "100 % kostenlos · Alles offen",
+
+    "game.tier.pass": "100 % kostenlos · Alles offen",
+
     "game.chess.title": "Schach",
     "game.chess.desc": "Vollständige FIDE-Regeln: Rochade, En Passant, 4-fach-Umwandlung, Matt, Patt, 3-fache Wiederholung und 50-Züge-Regel.",
     "game.chess.style": "3D-Helden ↔ Staunton-Holz",
@@ -1772,20 +2021,34 @@
     "bento.privacy.title": "Keine Werbung. Kein Tracking.",
     "bento.privacy.body": "Keine Abos, keine Pop-ups, keine Analyse-SDKs, keine Anmeldung.",
     "pricing.eyebrow": "Faire Preise",
-    "pricing.title": "Kostenlos spielen. Ein fairer Einmalkauf für alles.",
-    "pricing.sub": "Keine Abos, keine Timer, keine Werbung – niemals.",
-    "pricing.free.tag": "Dauerhaft gratis · 0 €",
-    "pricing.free.title": "Starter & Tierschach",
-    "pricing.free.li1": "100 % Tierschach (Klassik, Blind-Box, Meister-KI & LAN/SharePlay)",
-    "pricing.free.li2": "Schach, Xiangqi & Go (9/13/19) mit Leichter/Mittlerer KI",
-    "pricing.free.li3": "Lokales 2-Spieler-Duell & Figuren ↔ Klassik-Wechsel",
-    "pricing.free.li4": "Tritt jedem LAN- oder SharePlay-Raum gratis bei",
-    "pricing.pass.tag": "Einmalkauf · 4,99 $",
-    "pricing.pass.title": "Komplett-Pass",
-    "pricing.pass.li1": "Meister-KI für Schach, Xiangqi & Go freischalten",
-    "pricing.pass.li2": "Hoste LAN- & SharePlay-Räume (Freunde gratis!)",
-    "pricing.pass.li3": "Universal für iPhone, iPad, Mac, Apple TV & Vision Pro",
-    "pricing.pass.li4": "Familienfreigabe · Kein Abo · Keine Werbung",
+    "pricing.title": "100 % kostenlos. Alles freigeschaltet.",
+
+    "pricing.sub": "Kein Abo, keine In-App-Käufe, keine Werbung.",
+
+    "pricing.free.tag": "Kostenlos · 0 €",
+
+    "pricing.free.title": "Alle 4 klassischen 3D-Spiele",
+
+    "pricing.free.li1": "Schach, Xiangqi, Go (9/13/19) & Tierschach",
+
+    "pricing.free.li2": "Alle 3 Offline-KI-Stufen inkl. Meister-KI",
+
+    "pricing.free.li3": "3D-Figuren ↔ Klassik & 15 3D-Zwischensequenzen",
+
+    "pricing.free.li4": "Lokal zu Zweit sowie LAN/SharePlay-Hosting kostenlos",
+
+    "pricing.pass.tag": "Ohne Werbung · Ohne IAP",
+
+    "pricing.pass.title": "Familienfreundlich & privat",
+
+    "pricing.pass.li1": "Keine Werbung, kein Tracking, kein Konto nötig",
+
+    "pricing.pass.li2": "Kein Abo, keine Paywalls, keine Timer",
+
+    "pricing.pass.li3": "iPhone, iPad, Mac, Apple TV & Vision Pro",
+
+    "pricing.pass.li4": "8 Sprachen & automatisches Hell-/Dunkel-Design",
+
     "help.toc.chess": "Schachregeln",
     "help.toc.xiangqi": "Xiangqi-Regeln",
     "help.toc.go": "Go-Regeln",
@@ -1799,9 +2062,12 @@
     "help.go.p": "Abwechselnd Steine setzen. 1-Freiheit-Gruppen zittern (Atari). Zwei Pässe beenden nach chinesischer Zählung (+7,5 Komi).",
     "help.jungle.h": "4. Tierschach / Dou Shou Qi (9×7)",
     "help.jungle.p": "Elefant (8) > Löwe (7) > Tiger (6) > Leopard (5) > Wolf (4) > Hund (3) > Katze (2) > Ratte (1) > Elefant! Inklusive Blind-Box.",
-    "help.lan.p": "Verbinde Geräte im gleichen WLAN für LAN oder starte FaceTime-SharePlay. Ein Host mit Pass genügt – Freunde spielen gratis mit!",
-    "help.restore.h": "7. Käufe wiederherstellen & Kontakt",
-    "help.restore.p": "Neues Gerät? Öffne Salon → Pass → Käufe wiederherstellen (Familienfreigabe inklusive). Kontakt: cameoshell09@gmail.com."
+    "help.lan.p": "Im selben WLAN über Multiplayer kostenlos Räume erstellen oder beitreten – oder FaceTime SharePlay kostenlos starten!",
+
+    "help.restore.h": "7. Zwischensequenzen & Kontakt",
+
+    "help.restore.p": "3D-Zwischensequenzen, Stilwechsel und Soundeffekte jederzeit in den Einstellungen umschalten. Kontakt: cameoshell09@gmail.com."
+
   },
   "es-MX": {
     "meta.home.title": "Gambit Parlor: Ajedrez, Xiangqi, Go y Animal 3D para Apple",
@@ -1809,7 +2075,8 @@
     "meta.help.title": "Ayuda, Reglas y Multijugador — Gambit Parlor",
     "meta.help.desc": "Reglas de Ajedrez, Xiangqi, Go y Animal, atajos (⌘K / ⌘Y), SharePlay/LAN y restaurar compras.",
     "meta.privacy.title": "Privacidad — Gambit Parlor (antes Jungle Gambit)",
-    "meta.privacy.desc": "Cero datos personales, cero anuncios, StoreKit 2 de Apple y LAN estrictamente local.",
+    "meta.privacy.desc": "Gambit Parlor no recopila datos, sin anuncios ni compras integradas y LAN estrictamente local.",
+
     "nav.features": "Funciones",
     "nav.platforms": "Plataformas",
     "nav.animals": "Animales",
@@ -1823,7 +2090,8 @@
     "hero.sub": "Gambit Parlor reúne Ajedrez (8×8), Xiangqi (10×9), Go (9/13/19) y Ajedrez Animal (9×7) sin anuncios. Cambia entre figuras 3D y madera clásica, sin wifi o por SharePlay y LAN.",
     "hero.cta.primary": "Descargar en App Store",
     "hero.cta.secondary": "Ver los 4 juegos",
-    "hero.trust.free": "Sin anuncios · Sin suscripción",
+    "hero.trust.free": "100 % gratis · Sin anuncios",
+
     "hero.trust.privacy": "Sin rastreo · Familiar",
     "hero.trust.lang": "8 idiomas · Claro y Oscuro",
     "hero.badge": "Ajedrez · Xiangqi · Go · Animal",
@@ -1881,6 +2149,14 @@
     "platforms.vision.b1": "Cápsula flotante centrada de 420 pt sin distracciones",
     "platforms.vision.b2": "Pellizca y arrastra los animales o admira sus expresiones de cerca",
     "platforms.vision.b3": "Ícono 3D por capas y juego cruzado LAN con iPhone y Mac",
+    "hero.cta.android": "Descargar APK de Android",
+    "hero.cta.android_meta": "Android 8.0+ · APK ARM64 firmado (v2.0.0 · 53 MB) · 100 % gratis",
+    "platforms.tab.android": "Android",
+    "platforms.android.title": "Tablero 3D para teléfonos y tablets Android",
+    "platforms.android.desc": "Tablero 3D OpenGL ES 3.0 nativo: los 4 juegos, 15 cinemáticas, 3 niveles de IA y multijugador LAN gratis.",
+    "platforms.android.b1": "Arrastra piezas con fluidez sin chocar con la rotación 3D o el zoom",
+    "platforms.android.b2": "APK ARM64 firmado (Android 8.0+) sin anuncios ni rastreo",
+    "platforms.android.b3": "Modo claro y oscuro adaptable con 8 idiomas",
     "animals.eyebrow": "Los 8 animales",
     "animals.title": "Conoce al escuadrón de la selva.",
     "animals.sub": "Toca cualquier animal para ver su rango, habilidad especial y escuchar su voz.",
@@ -1904,19 +2180,24 @@
     "animal.1.desc": "Rango 1 · ¡El único animal que nada en el río y derrota al enorme Elefante en tierra firme!",
     "faq.eyebrow": "Preguntas frecuentes",
     "faq.title": "Respuestas rápidas",
-    "faq.q1": "¿Qué es gratis y qué incluye el Pase Acceso Total?",
-    "faq.a1": "Ajedrez Animal es 100 % gratis siempre. Ajedrez, Xiangqi y Go incluyen gratis IA Fácil/Media, 2J local y unirse a salas. El Pase único ($4.99) desbloquea IA Maestro y crear salas.",
+    "faq.q1": "¿Gambit Parlor es completamente gratis?",
+
+    "faq.a1": "¡Sí! Los 4 juegos, los 3 niveles de IA (incluido Maestro), 15 cinemáticas 3D, Figuras/Clásico, 2J local y crear o unirse a salas LAN y SharePlay están incluidos gratis sin anuncios ni compras integradas.",
+
     "faq.q2": "¿Qué pasó con Jungle Gambit?",
     "faq.a2": "¡Jungle Gambit evolucionó a Gambit Parlor v2.0! Ajedrez Animal sigue 100 % gratis junto a Ajedrez, Xiangqi y Go.",
-    "faq.q3": "¿Mis amigos pueden unirse sin el Pase?",
-    "faq.a3": "¡Sí! Solo el anfitrión necesita el Pase. Invitados y espectadores se unen gratis en cualquier dispositivo Apple.",
+    "faq.q3": "¿Mis amigos pueden unirse gratis por LAN o SharePlay?",
+
+    "faq.a3": "¡Sí! Crear y entrar a salas LAN o SharePlay en los 4 juegos es totalmente gratis.",
+
     "faq.q4": "¿Puedo alternar entre figuras 3D y madera clásica?",
     "faq.a4": "Sí: pulsa el botón de estilo (o ⌘Y en Mac) en cualquier momento.",
     "cta.title": "¿Listo para entrar a Gambit Parlor?",
     "cta.sub": "Cuatro clásicos 3D en todos tus dispositivos Apple. Sin anuncios.",
     "cta.help": "Abrir Centro de ayuda",
     "footer.top": "Volver arriba",
-    "footer.pledge": "Cero anuncios. Cero rastreo. Un pago opcional único.",
+    "footer.pledge": "Cero anuncios. Cero rastreo. Todo abierto gratis.",
+
     "footer.copy": "© 2026 Gambit Parlor (antes Jungle Gambit) · Creado para Apple.",
     "help.title": "Centro de ayuda y guía",
     "help.sub": "Reglas de los 4 juegos, atajos, SharePlay/LAN y restaurar compras.",
@@ -1964,14 +2245,18 @@
     "priv.n1.p": "Sin analíticas, sin anuncios, sin cuenta.",
     "priv.n2.t": "LAN local y SharePlay",
     "priv.n2.p": "LAN local y SharePlay vía FaceTime, sin servidores externos.",
-    "priv.n3.t": "Solo Apple StoreKit 2",
-    "priv.n3.p": "El pago único opcional lo procesa exclusivamente Apple.",
+    "priv.n3.t": "Sin compras integradas",
+
+    "priv.n3.p": "Los 4 juegos y todas las funciones están abiertos gratis sin datos de pago.",
+
     "priv.s1.h": "1. Cero recopilación de datos personales",
     "priv.s1.p": "Gambit Parlor funciona 100 % localmente en tus dispositivos Apple sin recopilar datos personales.",
     "priv.s2.h": "2. Red local y SharePlay",
     "priv.s2.p": "LAN usa MultipeerConnectivity solo en red local; SharePlay usa GroupActivities.",
-    "priv.s3.h": "3. Pago único opcional (StoreKit 2)",
-    "priv.s3.p": "El pago y En Familia de com.luopeike.junglegambit.parlor_pass los gestiona únicamente Apple.",
+    "priv.s3.h": "3. Sin compras integradas ni anuncios",
+
+    "priv.s3.p": "IA Maestro, cinemáticas 3D y salas LAN/SharePlay están abiertos gratis sin suscripciones, anuncios ni compras integradas.",
+
     "priv.s4.h": "4. Privacidad infantil y familiar",
     "priv.s4.p": "Sin rastreo, anuncios ni chat público, Gambit Parlor es seguro para niños (COPPA/GDPR-K).",
     "priv.s5.h": "5. Privacidad del sitio y contacto",
@@ -1998,8 +2283,10 @@
     "games.sub": "Toca cualquier juego para ver sus reglas, estilos figura/clásico, animaciones y escuchar su sonido.",
     "games.rulesLink": "Ver reglas completas",
     "games.playFoley": "Probar sonido",
-    "game.tier.free": "100 % gratis siempre",
-    "game.tier.pass": "Fácil/Media y 2J gratis · Pase: Maestro/Anfitrión",
+    "game.tier.free": "100 % gratis · Todo abierto",
+
+    "game.tier.pass": "100 % gratis · Todo abierto",
+
     "game.chess.title": "Ajedrez",
     "game.chess.desc": "Reglas FIDE completas: enroque, al paso, coronación con 4 opciones, mate, ahogado, triple repetición y 50 jugadas.",
     "game.chess.style": "Héroes 3D ↔ Madera Staunton",
@@ -2027,20 +2314,34 @@
     "bento.privacy.title": "Sin anuncios. Sin rastreo.",
     "bento.privacy.body": "Sin suscripciones, sin ventanas molestas, sin rastreadores ni cuentas.",
     "pricing.eyebrow": "Precio honesto",
-    "pricing.title": "Gratis para jugar. Un pago único justo si lo quieres todo.",
-    "pricing.sub": "Sin suscripciones, sin energía limitada, sin anuncios.",
-    "pricing.free.tag": "Gratis siempre · $0",
-    "pricing.free.title": "Inicio y Ajedrez Animal",
-    "pricing.free.li1": "100 % de Ajedrez Animal (Clásico, Ciego, IA Maestro y LAN/SharePlay)",
-    "pricing.free.li2": "Ajedrez, Xiangqi y Go (9/13/19) con IA Fácil y Media",
-    "pricing.free.li3": "2 jugadores local y cambio Figuras ↔ Clásico",
-    "pricing.free.li4": "Únete gratis a salas LAN o SharePlay en los 4 juegos",
-    "pricing.pass.tag": "Pago único · $4.99",
-    "pricing.pass.title": "Pase Acceso Total",
-    "pricing.pass.li1": "Desbloquea IA Maestro en Ajedrez, Xiangqi y Go",
-    "pricing.pass.li2": "Crea salas LAN y SharePlay (¡amigos gratis!)",
-    "pricing.pass.li3": "Universal en iPhone, iPad, Mac, Apple TV y Vision Pro",
-    "pricing.pass.li4": "En Familia · Sin suscripción · Sin anuncios",
+    "pricing.title": "100 % gratis. Todo desbloqueado.",
+
+    "pricing.sub": "Sin suscripciones, sin compras integradas, sin anuncios.",
+
+    "pricing.free.tag": "Gratis · $0",
+
+    "pricing.free.title": "Los 4 clásicos 3D completos",
+
+    "pricing.free.li1": "Ajedrez, Xiangqi, Go (9/13/19) y Ajedrez Animal",
+
+    "pricing.free.li2": "3 niveles de IA sin conexión (incluido Maestro)",
+
+    "pricing.free.li3": "Figuras 3D ↔ Clásico y 15 cinemáticas 3D",
+
+    "pricing.free.li4": "2J local + crear y entrar a salas LAN/SharePlay gratis",
+
+    "pricing.pass.tag": "Sin anuncios · Sin compras",
+
+    "pricing.pass.title": "Familiar y privado",
+
+    "pricing.pass.li1": "Cero anuncios, cero rastreo, sin cuentas",
+
+    "pricing.pass.li2": "Sin suscripciones, sin muros de pago",
+
+    "pricing.pass.li3": "iPhone, iPad, Mac, Apple TV y Vision Pro",
+
+    "pricing.pass.li4": "8 idiomas y modo Claro/Oscuro automático",
+
     "help.toc.chess": "Reglas Ajedrez",
     "help.toc.xiangqi": "Reglas Xiangqi",
     "help.toc.go": "Reglas Go",
@@ -2054,9 +2355,12 @@
     "help.go.p": "Alterna piedras en intersecciones. Grupos con 1 libertad tiemblan (Atari). Dos pases cierran con conteo chino (+7.5 komi).",
     "help.jungle.h": "4. Ajedrez Animal / Dou Shou Qi (9×7)",
     "help.jungle.p": "Elefante (8) > León (7) > Tigre (6) > Leopardo (5) > Lobo (4) > Perro (3) > Gato (2) > Ratón (1) > Elefante. Incluye Caja Misteriosa.",
-    "help.lan.p": "Conecta dispositivos al mismo Wi-Fi para LAN o inicia SharePlay. Solo el anfitrión necesita el Pase; ¡amigos gratis!",
-    "help.restore.h": "7. Restaurar compras y contacto",
-    "help.restore.p": "¿Nuevo dispositivo? Abre Salón → Pase → Restaurar compras (En Familia incluido). Correo: cameoshell09@gmail.com."
+    "help.lan.p": "En el mismo Wi-Fi abre Multijugador para crear o entrar gratis, o inicia FaceTime SharePlay gratis con espectadores.",
+
+    "help.restore.h": "7. Cinemáticas, estilos y contacto",
+
+    "help.restore.p": "Activa o desactiva cinemáticas 3D, estilo clásico y sonido desde Ajustes. Contacto: cameoshell09@gmail.com."
+
   }
 };
   function detectSystemLang() {

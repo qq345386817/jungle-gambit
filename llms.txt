@@ -8,11 +8,11 @@
 - **Bundle Identifier**: `com.luopeike.junglegambit`
 - **Version**: 2.0.0
 - **Category**: Games (Board / Strategy / Family)
-- **Price & Fair Monetization**:
-  - **Free Forever**: Animal Chess (100% free including Master AI, Blind Box, and LAN/SharePlay hosting). Chess, Xiangqi & Go include Easy & Medium offline AI, Local 2P pass-and-play, all board sizes, Classic mode, and **joining** friend rooms for free.
-  - **Optional One-Time Buyout**: `Parlor All-Access Pass` (`com.luopeike.junglegambit.parlor_pass`, $4.99 one-time, zero subscription, Family Sharing enabled, universal across Apple) unlocks Master AI and **hosting** LAN/SharePlay rooms in Chess, Xiangqi & Go.
+- **Price & Monetization**:
+  - **100% Free · All Features Unlocked**: All 4 games (Chess, Xiangqi, Go, and Animal Chess), all 3 offline AI tiers including Master AI, 3D cinematic cutscenes, Figurine/Classic toggle, Local 2P pass-and-play, and hosting or joining LAN & SharePlay rooms are completely free with zero ads, zero subscriptions, and zero in-app purchases.
   - **Zero Ads & Zero Tracking**: No advertising SDKs, no analytics trackers, no accounts required.
-- **Supported Apple Platforms**: iOS 16+, iPadOS 16+, macOS 14+, tvOS 16+, visionOS 2+
+- **Supported Platforms**: iOS 16+, iPadOS 16+, macOS 14+, tvOS 16+, visionOS 2+, Android 8.0+ (ARM64 signed APK)
+- **Android APK Download**: `downloads/GambitParlor-v2.0.0-android.apk` (SHA-256 checksum in `downloads/checksums.txt`)
 - **Supported Languages (8)**: `en-US`, `zh-Hans`, `zh-Hant`, `ja`, `ko`, `de-DE`, `fr-FR`, `es-MX`
 - **Developer & Support**: Peike Luo · `cameoshell09@gmail.com`
 

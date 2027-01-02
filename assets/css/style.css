@@ -469,6 +469,35 @@ button, select { font-family: inherit; }
   transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
 }
+.btn-android {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  padding: 0 24px;
+  border-radius: var(--r-pill);
+  background: #1a7f52;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.24s var(--ease-spring), box-shadow 0.24s, background-color 0.2s;
+}
+.btn-android:hover {
+  background: #146943;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+.android-apk-note {
+  margin: -10px 0 20px;
+  font-size: 13px;
+  color: var(--ink-muted, #6f6a61);
+}
+.android-apk-note a {
+  text-decoration: underline;
+  font-weight: 600;
+}
 .btn-secondary {
   display: inline-flex;
   align-items: center;

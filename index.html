@@ -10,7 +10,7 @@
   <meta name="apple-itunes-app" content="app-id=6847436243" />
   <meta property="og:site_name" content="Gambit Parlor" />
   <meta property="og:title" content="Gambit Parlor — 3D Chess, Xiangqi, Go &amp; Animal Chess" />
-  <meta property="og:description" content="Four timeless board games brought alive in tactile 3D across all Apple devices. Switch Figurines ↔ Classic pieces anytime. Zero ads, zero tracking, fair optional one-time Pass." />
+  <meta property="og:description" content="Four timeless board games brought alive in tactile 3D across all Apple devices. Switch Figurines ↔ Classic pieces anytime. Zero ads, zero tracking, 100% free with zero in-app purchases." />
   <meta property="og:url" content="https://jungle-gambit.luopeike.com/" />
   <meta property="og:image" content="https://jungle-gambit.luopeike.com/assets/images/og-cover.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -57,8 +57,8 @@
         "applicationCategory": "GameApplication",
         "applicationSubCategory": "Board",
         "genre": ["Board Game", "Strategy", "Family"],
-        "gamePlatform": ["iOS", "iPadOS", "macOS", "tvOS", "visionOS"],
-        "operatingSystem": "iOS 16+, iPadOS 16+, macOS 14+, tvOS 16+, visionOS 2+",
+        "gamePlatform": ["iOS", "iPadOS", "macOS", "tvOS", "visionOS", "Android"],
+        "operatingSystem": "iOS 16+, iPadOS 16+, macOS 14+, tvOS 16+, visionOS 2+, Android 8.0+",
         "playMode": ["SinglePlayer", "MultiPlayer"],
         "inLanguage": ["en-US", "zh-Hans", "zh-Hant", "ja", "ko", "de-DE", "fr-FR", "es-MX"],
         "softwareVersion": "2.0.0",
@@ -73,8 +73,8 @@
           },
           {
             "@type": "Offer",
-            "name": "Parlor All-Access Pass (Optional One-Time Buyout)",
-            "price": "4.99",
+            "name": "Gambit Parlor (Free · All Features Unlocked)",
+            "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock"
           }
@@ -97,10 +97,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is free vs. included in the optional Parlor All-Access Pass?",
+            "name": "Is Gambit Parlor completely free right now?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Animal Chess is 100% free forever — including Master AI, Blind Box, and hosting LAN/SharePlay. Chess, Xiangqi, and Go include Easy & Medium offline AI, Local 2-Player, all board sizes, Classic mode, and joining friend rooms for free. The optional one-time Parlor All-Access Pass ($4.99, no subscription, Family Sharing, universal across Apple) unlocks Master AI and hosting LAN/SharePlay rooms in Chess, Xiangqi, and Go."
+              "text": "Yes! All 4 classic games (Chess, Xiangqi, Go, and Animal Chess), all 3 offline AI tiers including Master AI, 3D cinematic cutscenes, Figurine/Classic switching, Local 2-Player, and hosting or joining LAN & SharePlay rooms are currently 100% free with zero ads, zero subscriptions, and zero in-app purchases."
             }
           },
           {
@@ -113,10 +113,10 @@
           },
           {
             "@type": "Question",
-            "name": "Can friends join my LAN or SharePlay match without buying the Pass?",
+            "name": "Can friends join my LAN or SharePlay match for free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! Only the Host needs the Pass to create a Chess, Xiangqi, or Go room. Guests and live spectators join free on iPhone, iPad, Mac, Apple TV, or Apple Vision Pro."
+              "text": "Yes! Hosting and joining LAN or SharePlay rooms across Chess, Xiangqi, Go, and Animal Chess is completely free on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro."
             }
           },
           {
@@ -216,8 +216,13 @@
                 <span aria-hidden="true"></span>
                 <span data-i18n="hero.cta.primary">Download on App Store</span>
               </a>
+              <a class="btn-android" href="downloads/GambitParlor-v2.0.0-android.apk" download="GambitParlor-v2.0.0-android.apk">
+                <span aria-hidden="true">🤖</span>
+                <span data-i18n="hero.cta.android">Download Android APK</span>
+              </a>
               <a class="btn-secondary" href="#games" data-i18n="hero.cta.secondary">Explore 4 Games</a>
             </div>
+            <p class="android-apk-note" data-i18n="hero.cta.android_meta">Android 8.0+ · ARM64 Signed APK (v2.0.0 · 53 MB) · 100% Free · <a href="downloads/checksums.txt">SHA-256</a></p>
             <div class="trust-strip">
               <span class="trust-item">✦ <span data-i18n="hero.trust.free">Zero Ads · Zero Subscriptions</span></span>
               <span class="trust-item">🛡 <span data-i18n="hero.trust.privacy">Zero Tracking · Family Safe</span></span>
@@ -404,6 +409,7 @@
             <button type="button" class="stage-tab active" data-platform="mac">💻 <span data-i18n="platforms.tab.mac">Mac</span></button>
             <button type="button" class="stage-tab" data-platform="tv">📺 <span data-i18n="platforms.tab.tv">Apple TV</span></button>
             <button type="button" class="stage-tab" data-platform="vision">🥽 <span data-i18n="platforms.tab.vision">Vision Pro</span></button>
+            <button type="button" class="stage-tab" data-platform="android">🤖 <span data-i18n="platforms.tab.android">Android</span></button>
           </div>
           <div class="stage-viewport">
             <div class="stage-frame">
@@ -425,28 +431,28 @@
       <div class="container">
         <div class="section-head centered reveal">
           <div class="section-eyebrow" data-i18n="pricing.eyebrow">Honest Pricing</div>
-          <h2 data-i18n="pricing.title">Free to play. One fair buyout if you want it all.</h2>
-          <p data-i18n="pricing.sub">No subscriptions, no energy timers, no ads — ever.</p>
+          <h2 data-i18n="pricing.title">100% Free. Every feature unlocked.</h2>
+          <p data-i18n="pricing.sub">No subscriptions, no in-app purchases, no ads — ever.</p>
         </div>
         <div class="pass-compare-grid reveal">
           <article class="pass-box">
-            <span class="pass-price-tag" data-i18n="pricing.free.tag">Free Forever · $0</span>
-            <h3 data-i18n="pricing.free.title">Starter &amp; Animal Chess</h3>
+            <span class="pass-price-tag" data-i18n="pricing.free.tag">Free · $0</span>
+            <h3 data-i18n="pricing.free.title">All 4 Classic 3D Games</h3>
             <ul>
-              <li data-i18n="pricing.free.li1">100% of Animal Chess (Classic, Blind Box, Master AI &amp; LAN/SharePlay hosting)</li>
-              <li data-i18n="pricing.free.li2">Chess, Xiangqi &amp; Go (9/13/19) with Easy &amp; Medium offline AI</li>
-              <li data-i18n="pricing.free.li3">Local 2-Player pass-and-play &amp; Figurine ↔ Classic piece toggle</li>
-              <li data-i18n="pricing.free.li4">Join any friend's LAN or SharePlay room across all 4 games</li>
+              <li data-i18n="pricing.free.li1">Chess (8×8), Xiangqi (10×9), Go (9/13/19) &amp; Animal Chess (Classic &amp; Blind Box)</li>
+              <li data-i18n="pricing.free.li2">All 3 offline AI tiers including Master AI across every game</li>
+              <li data-i18n="pricing.free.li3">Live 3D Figurine ↔ Classic piece toggle &amp; 15 cinematic cutscenes</li>
+              <li data-i18n="pricing.free.li4">Local 2-Player, plus hosting &amp; joining LAN / SharePlay rooms free</li>
             </ul>
           </article>
           <article class="pass-box gold">
-            <span class="pass-price-tag" data-i18n="pricing.pass.tag">One-Time Buyout · $4.99</span>
-            <h3 data-i18n="pricing.pass.title">Parlor All-Access Pass</h3>
+            <span class="pass-price-tag" data-i18n="pricing.pass.tag">Zero Ads · Zero IAP</span>
+            <h3 data-i18n="pricing.pass.title">Family-First &amp; Private</h3>
             <ul>
-              <li data-i18n="pricing.pass.li1">Unlock Master AI in Chess, Xiangqi &amp; Go (9×9, 13×13, 19×19)</li>
-              <li data-i18n="pricing.pass.li2">Host LAN &amp; SharePlay rooms in all 4 games (friends join free!)</li>
+              <li data-i18n="pricing.pass.li1">Zero ads, zero tracking SDKs, zero accounts required</li>
+              <li data-i18n="pricing.pass.li2">No subscriptions, no paywalls, no energy timers</li>
               <li data-i18n="pricing.pass.li3">Universal across iPhone, iPad, Mac, Apple TV &amp; Apple Vision Pro</li>
-              <li data-i18n="pricing.pass.li4">Family Sharing enabled · Zero subscriptions · Zero ads</li>
+              <li data-i18n="pricing.pass.li4">Adaptive Light &amp; Dark Mode in 8 languages</li>
             </ul>
           </article>
         </div>
@@ -462,16 +468,16 @@
         </div>
         <div class="faq-list reveal">
           <details class="faq-card" open>
-            <summary data-i18n="faq.q1">What is free vs. included in the optional Parlor All-Access Pass?</summary>
-            <p data-i18n="faq.a1">Animal Chess is 100% free forever — including Master AI, Blind Box, and hosting LAN/SharePlay. Chess, Xiangqi, and Go include Easy &amp; Medium offline AI, Local 2-Player, all board sizes, Classic mode, and joining friend rooms for free. The optional one-time Parlor All-Access Pass ($4.99, no subscription, Family Sharing, universal across Apple) unlocks Master AI and hosting LAN/SharePlay rooms in Chess, Xiangqi, and Go.</p>
+            <summary data-i18n="faq.q1">Is Gambit Parlor completely free right now?</summary>
+            <p data-i18n="faq.a1">Yes! All 4 classic games (Chess, Xiangqi, Go, and Animal Chess), all 3 offline AI tiers including Master AI, 3D cinematic cutscenes, Figurine/Classic switching, Local 2-Player, and hosting or joining LAN &amp; SharePlay rooms are currently 100% free with zero ads, zero subscriptions, and zero in-app purchases.</p>
           </details>
           <details class="faq-card">
             <summary data-i18n="faq.q2">What happened to Jungle Gambit?</summary>
             <p data-i18n="faq.a2">Jungle Gambit grew into Gambit Parlor (活棋馆) in v2.0! Existing players keep 100% of Animal Chess free forever — now joined by Chess, Xiangqi, and Go in the exact same ad-free native Apple app.</p>
           </details>
           <details class="faq-card">
-            <summary data-i18n="faq.q3">Can friends join my LAN or SharePlay match without buying the Pass?</summary>
-            <p data-i18n="faq.a3">Yes! Only the Host needs the Pass to create a Chess, Xiangqi, or Go room. Guests and live spectators join free on iPhone, iPad, Mac, Apple TV, or Apple Vision Pro.</p>
+            <summary data-i18n="faq.q3">Can friends join my LAN or SharePlay match for free?</summary>
+            <p data-i18n="faq.a3">Yes! Hosting and joining LAN or SharePlay rooms across Chess, Xiangqi, Go, and Animal Chess is completely free on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro.</p>
           </details>
           <details class="faq-card">
             <summary data-i18n="faq.q4">Can I switch between 3D Figurines and Classic wooden pieces?</summary>
@@ -501,6 +507,10 @@
               <span aria-hidden="true"></span>
               <span data-i18n="hero.cta.primary">Download on App Store</span>
             </a>
+            <a class="btn-android" href="downloads/GambitParlor-v2.0.0-android.apk" download="GambitParlor-v2.0.0-android.apk">
+              <span aria-hidden="true">🤖</span>
+              <span data-i18n="hero.cta.android">Download Android APK</span>
+            </a>
             <a class="btn-secondary" href="help.html" data-i18n="cta.help">Open Help Center</a>
           </div>
         </div>
@@ -521,7 +531,7 @@
         <a href="https://github.com/qq345386817/jungle-gambit" target="_blank" rel="noopener">GitHub</a>
       </div>
       <div class="footer-langs" id="footer-langs" aria-label="Language Switcher"></div>
-      <a class="footer-pledge" href="privacy.html" data-i18n="footer.pledge">Zero ads. Zero tracking. One fair optional buyout.</a>
+      <a class="footer-pledge" href="privacy.html" data-i18n="footer.pledge">Zero ads. Zero tracking. Free &amp; all features unlocked.</a>
       <p class="footer-copy" data-i18n="footer.copy">© 2026 Gambit Parlor (formerly Jungle Gambit) · Crafted independently for Apple platforms.</p>
     </div>
   </footer>

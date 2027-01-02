@@ -42,6 +42,13 @@
       descKey: "platforms.vision.desc",
       bullets: ["platforms.vision.b1", "platforms.vision.b2", "platforms.vision.b3"],
     },
+    android: {
+      light: "assets/images/android-light.jpg",
+      dark: "assets/images/android-dark.jpg",
+      titleKey: "platforms.android.title",
+      descKey: "platforms.android.desc",
+      bullets: ["platforms.android.b1", "platforms.android.b2", "platforms.android.b3"],
+    },
   };
 
   const GAMES = [

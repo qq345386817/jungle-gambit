@@ -1,0 +1,4 @@
+# Gambit Parlor v2.0.0 — Android Release APK (ARM64)
+# Package: com.luopeike.junglegambit | Version: 2.0.0 (20000)
+# Size: 55632368 bytes
+f86daaa44175d64c5ab13d061264ba9f5e329c0b6c5f26e6b0fa59a1b7cbc640  GambitParlor-v2.0.0-android.apk
